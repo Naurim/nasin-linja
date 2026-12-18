@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-30750,6.7647049e-5)">
+    <circle
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:175;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path335-2-0-2-0-0-4"
+       cx="31225"
+       cy="1174.9998"
+       r="93.75" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path470"
+       d="m 31000,599.99988 a 225,149.99998 0 0 1 185.929,-147.72115 225,149.99998 0 0 1 250.502,96.41814 225,149.99998 0 0 1 -98.931,181.20681" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 31225.001,974.99983 v -225 l 112.5,-20.0962"
+       id="path471" />
+  </g>
+</svg>

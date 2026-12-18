@@ -1,0 +1,149 @@
+# nasin-linja
+[Russian](README_RU.MD)
+---
+
+![preview](preview.png)
+
+A font for **sitelen pona**. Latin-script text is turned into sitelen pona glyphs: just swap the font - every substitution is done by the font itself, much like [sitelen sa](https://jackhumbert.github.io/sitelen-sa/), no converter is needed.
+
+The input differs in places from sitelen pona [ASCII-input](https://sitelenpona.net/ascii.html). There are no combined glyphs except `seme`+`a` (typed simply as `semea`, with no extra combining mark).
+
+## Escaping
+
+Most automatic substitutions can be cancelled by putting a `\`(backslash) before the character or before the start of a word. `\\` renders as a single `\`.
+
+| input | result |
+|---|---|
+| `\toki` | letters instead of a glyph |
+| `\[` | a bracket without a cartouche |
+| `\A` | a letter without a cartouche |
+| `\_` | a plain underscore |
+| `\=` | a plain equals sign |
+| `\\` | one visible backslash |
+| `\\ toki` | a backslash and a glyph |
+
+## Spaces
+
+| input | result |
+|---|---|
+| ` ` (regular space) | zero width |
+| `~` | half a glyph width |
+| `\|` | a full glyph width |
+
+## Words
+
+A word written in Latin script is replaced with a glyph, but only on an exact match with an existing word.
+
+### Differences from the usual set
+
+| what | how |
+|---|---|
+| `sewi` | the alternative glyph by default (an upside-down `anpa`); the standard one is `sewi2` |
+| `ni` | has no direction on its own, a direction must be added separately. |
+| `pu` | not present |
+
+## Alternative and combined glyphs
+
+| input | glyph |
+|---|---|
+| `mu2` | alternative `mu` |
+| `mute2` | alternative `mute` |
+| `sewi2` | standard `sewi` |
+| `aa` / `aaa` | `a` with extra emitters |
+| `oo` / `ooo` | `o` with extra emitters |
+| `nn` / `nnn` | `n` with extra emitters |
+| `semea` | combined `seme` + `a` |
+
+`seme a` with a space gives two separate glyphs. No other way of combining is supported at the moment.
+
+## Long `a` and `n`
+
+| input | result |
+|---|---|
+| `a_` | long `a` |
+| `aa_` | long `aa` |
+| `aaa_` | long `aaa` |
+| `n_` | long `n` |
+| `nn_` | long `nn` |
+| `nnn_` | long `nnn` |
+| `a__`, `a___` | each additional `_` lengthens the stroke |
+
+## Directional `ni`
+
+| input | direction |
+|---|---|
+| `ni` | no direction |
+| `niV` | down |
+| `ni<` | left |
+| `ni^` | up |
+| `ni>` | right |
+| `niV<` / `ni<V` | down-left |
+| `ni^<` / `ni<^` | up-left |
+| `ni^>` / `ni>^` | up-right |
+| `niV>` / `ni>V` | down-right |
+
+Unlike *ASCII-input*, `V` must be uppercase (a limitation of the way Latin script are turned into glyphs. On the other hand, all the other direction markers need Shift anyway).
+
+## Cartouches
+
+| input | result |
+|---|---|
+| `[` | start of a cartouche |
+| `]` | end of a cartouche |
+| `=` | middle of a cartouche |
+| `[toki pona]` | a cartouche with content |
+
+A cartouche can hold anything: glyphs, Latin letters, digits, punctuation.
+
+### Latin cartouches
+
+Words that starts with a capital letter are automatically placed in a cartouche.
+
+| input | result |
+|---|---|
+| `Nalin` | cartouche “Nalin” |
+| `Lalala` | cartouche “Lalala” |
+| `A B` | two separate cartouches |
+| `aA` | no cartouche opens |
+| `\A` | a plain letter without a cartouche |
+
+### [nasin sitelen kalama](https://sona.pona.la/wiki/nasin_sitelen_kalama)
+
+| input | result |
+|---|---|
+| `.` | one dot |
+| `..` | two dots |
+| `...` | three dots |
+| `:` | colon |
+
+Outside cartouches, dots and colons is ordinary punctuation.
+
+### [nasin sitelen kalama pi linja lili](https://sona.pona.la/wiki/nasin_sitelen_kalama_pi_linja_lili)
+
+| input | result |
+|---|---|
+| `,` | one tally mark |
+| `,,` | two |
+| `,,,` | three |
+| `,,,,` | four |
+| `,,,,,` | five |
+
+Outside a cartouche, commas stay commas.
+
+## Punctuation
+
+| input | result |
+|---|---|
+| `.` | period |
+| `..` | two periods in one glyph |
+| `...` | three periods in one glyph |
+| `te` / `to` | quotation marks |
+
+## Building
+
+Developed with `Python 3.14.8`.
+
+```
+python -m pip install -r requirements.txt
+python main.py
+```

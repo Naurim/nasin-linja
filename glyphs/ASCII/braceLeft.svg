@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="glyphs.svg"
+   inkscape:export-batch-name=""
+   inkscape:export-batch-path="ASCII"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="0.11313708"
+     inkscape:cx="229716.9"
+     inkscape:cy="3137.7863"
+     inkscape:window-width="2054"
+     inkscape:window-height="1414"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="false">
+    <inkscape:grid
+       id="grid3"
+       units="px"
+       originx="-32125"
+       originy="350"
+       spacingx="100"
+       spacingy="100"
+       empcolor="#e50000"
+       empopacity="0.30196078"
+       color="#2600e5"
+       opacity="0.14901961"
+       empspacing="2"
+       enabled="true"
+       visible="false" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="1150"
+       height="1700.0001"
+       id="page28"
+       margin="350 75"
+       bleed="0"
+       inkscape:label="braceLeft" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-39950,6.7647049e-5)">
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path477-6"
+       sodipodi:type="arc"
+       sodipodi:cx="-40650"
+       sodipodi:cy="574.99994"
+       sodipodi:rx="125"
+       sodipodi:ry="125.00002"
+       sodipodi:start="4.712389"
+       sodipodi:end="0"
+       sodipodi:arc-type="arc"
+       d="m -40650,449.99992 a 125,125.00002 0 0 1 125,125.00002"
+       sodipodi:open="true"
+       transform="scale(-1,1)" />
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path477-9-0"
+       sodipodi:type="arc"
+       sodipodi:cx="-40650"
+       sodipodi:cy="-1124.9999"
+       sodipodi:rx="125"
+       sodipodi:ry="125.00002"
+       sodipodi:start="4.712389"
+       sodipodi:end="0"
+       sodipodi:arc-type="arc"
+       d="m -40650,-1249.9999 a 125,125.00002 0 0 1 125,125"
+       sodipodi:open="true"
+       transform="scale(-1)" />
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path477-7-4"
+       sodipodi:type="arc"
+       sodipodi:cx="40400"
+       sodipodi:cy="974.99994"
+       sodipodi:rx="125"
+       sodipodi:ry="125.00002"
+       sodipodi:start="4.712389"
+       sodipodi:end="0"
+       sodipodi:arc-type="arc"
+       d="m 40400,849.99992 a 125,125.00002 0 0 1 125,125.00002"
+       sodipodi:open="true" />
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path477-7-5-4"
+       sodipodi:type="arc"
+       sodipodi:cx="40400"
+       sodipodi:cy="-724.99994"
+       sodipodi:rx="125"
+       sodipodi:ry="125.00002"
+       sodipodi:start="4.712389"
+       sodipodi:end="0"
+       sodipodi:arc-type="arc"
+       d="m 40400,-849.99996 a 125,125.00002 0 0 1 125,125.00002"
+       sodipodi:open="true"
+       transform="scale(1,-1)" />
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 40525,575 V 725"
+       id="path478-9" />
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 40525,1124.9999 V 975"
+       id="path479-6" />
+  </g>
+</svg>

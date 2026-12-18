@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="glyphs.svg"
+   inkscape:export-batch-name=""
+   inkscape:export-batch-path="ASCII"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="0.11313708"
+     inkscape:cx="229716.9"
+     inkscape:cy="3137.7863"
+     inkscape:window-width="2054"
+     inkscape:window-height="1414"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="false">
+    <inkscape:grid
+       id="grid3"
+       units="px"
+       originx="-204065"
+       originy="350"
+       spacingx="100"
+       spacingy="100"
+       empcolor="#e50000"
+       empopacity="0.30196078"
+       color="#2600e5"
+       opacity="0.14901961"
+       empspacing="2"
+       enabled="true"
+       visible="false" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="1150"
+       height="1700.0001"
+       id="page307"
+       margin="350 75"
+       bleed="0"
+       inkscape:label="telo" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="pts2ellipse"
+       id="path-effect49-0"
+       is_visible="true"
+       lpeversion="1"
+       method="auto"
+       gen_arc="true"
+       arc_other="false"
+       slice_arc="false"
+       gen_isometric_frame="false"
+       draw_axes="false"
+       gen_perspective_frame="false"
+       draw_perspective_axes="false"
+       rot_axes="0"
+       draw_ori_path="false" />
+    <inkscape:path-effect
+       effect="pts2ellipse"
+       id="path-effect49-6-3"
+       is_visible="true"
+       lpeversion="1"
+       method="auto"
+       gen_arc="true"
+       arc_other="false"
+       slice_arc="false"
+       gen_isometric_frame="false"
+       draw_axes="false"
+       gen_perspective_frame="false"
+       draw_perspective_axes="false"
+       rot_axes="0"
+       draw_ori_path="false" />
+    <inkscape:path-effect
+       effect="pts2ellipse"
+       id="path-effect49-5-5"
+       is_visible="true"
+       lpeversion="1"
+       method="auto"
+       gen_arc="true"
+       arc_other="false"
+       slice_arc="false"
+       gen_isometric_frame="false"
+       draw_axes="false"
+       gen_perspective_frame="false"
+       draw_perspective_axes="false"
+       rot_axes="0"
+       draw_ori_path="false" />
+    <inkscape:path-effect
+       effect="pts2ellipse"
+       id="path-effect49-6-9-8"
+       is_visible="true"
+       lpeversion="1"
+       method="auto"
+       gen_arc="true"
+       arc_other="false"
+       slice_arc="false"
+       gen_isometric_frame="false"
+       draw_axes="false"
+       gen_perspective_frame="false"
+       draw_perspective_axes="false"
+       rot_axes="0"
+       draw_ori_path="false" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-211890,-7.9999999e-4)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 92740,699.99995 c -70.542,-47.71929 -112.805,-127.33399 -112.805,-212.49998 0,-85.16598 42.263,-164.78068 112.805,-212.49997"
+       id="path49-9"
+       inkscape:path-effect="#path-effect49-0"
+       inkscape:original-d="m 92740,275 -112.5,224.99997 112.5,199.99998"
+       transform="rotate(-90,152777.5,-58987.5)" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 92740,699.99995 c -70.542,-47.71929 -112.805,-127.33399 -112.805,-212.49998 0,-85.16598 42.263,-164.78068 112.805,-212.49997"
+       id="path49-0-9"
+       inkscape:path-effect="#path-effect49-6-3"
+       inkscape:original-d="m 92740,275 -112.5,224.99997 112.5,199.99998"
+       transform="rotate(90,152427.5,60737.5)" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 92740,699.99995 c -70.542,-47.71929 -112.805,-127.33399 -112.805,-212.49998 0,-85.16598 42.263,-164.78068 112.805,-212.49997"
+       id="path49-4-8"
+       inkscape:path-effect="#path-effect49-5-5"
+       inkscape:original-d="m 92740,275 -112.5,224.99997 112.5,199.99998"
+       transform="rotate(-90,152577.5,-59187.5)" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 92740,699.99995 c -70.542,-47.71929 -112.805,-127.33399 -112.805,-212.49998 0,-85.16598 42.263,-164.78068 112.805,-212.49997"
+       id="path49-0-7-0"
+       inkscape:path-effect="#path-effect49-6-9-8"
+       inkscape:original-d="m 92740,275 -112.5,224.99997 112.5,199.99998"
+       transform="rotate(90,152627.5,60537.5)" />
+  </g>
+</svg>

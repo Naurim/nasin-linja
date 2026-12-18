@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="glyphs.svg"
+   inkscape:export-batch-name=""
+   inkscape:export-batch-path="/home/naurim/Documents/nasin linja/glyphs"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="0.11313708"
+     inkscape:cx="229716.9"
+     inkscape:cy="3137.7863"
+     inkscape:window-width="2054"
+     inkscape:window-height="1414"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="false">
+    <inkscape:grid
+       id="grid3"
+       units="px"
+       originx="-235935"
+       originy="350"
+       spacingx="100"
+       spacingy="100"
+       empcolor="#e50000"
+       empopacity="0.30196078"
+       color="#2600e5"
+       opacity="0.14901961"
+       empspacing="2"
+       enabled="true"
+       visible="false" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="1150"
+       height="1700.0001"
+       id="page333"
+       margin="350 75"
+       bleed="0"
+       inkscape:label=".notdef" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-243760,-7.9999999e-4)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 243985,425.00115 h 700 v 849.99755 h -700 z"
+       id="path71-3-1" />
+    <circle
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path481-39-2-0"
+       cx="244335"
+       cy="1005.5375"
+       r="91.474998" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 244478,707.594 c -31.52,58.11405 -203.04,228.65379 -203.04,228.65379"
+       id="path482-12-8-2"
+       inkscape:transform-center-y="-575.00002"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path105-5"
+       sodipodi:type="arc"
+       sodipodi:cx="244335.72"
+       sodipodi:cy="687.30066"
+       sodipodi:rx="147.30238"
+       sodipodi:ry="78.40744"
+       sodipodi:start="2.6179939"
+       sodipodi:end="0.26179939"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="m 244208.15,726.50438 a 147.30238,78.40744 0 0 1 23.41,-94.64615 147.30238,78.40744 0 0 1 177.81,-12.46041 147.30238,78.40744 0 0 1 68.63,88.19618" />
+  </g>
+</svg>

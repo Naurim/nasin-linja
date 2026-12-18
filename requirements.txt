@@ -1,0 +1,6 @@
+absl-py==2.5.1
+fonttools==4.69.1
+lxml==6.2.1
+picosvg==0.23.0
+pillow==13.0.0
+skia-pathops==0.9.2

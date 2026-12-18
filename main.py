@@ -1,0 +1,145 @@
+import os
+
+from picosvg.svg import SVG
+from picosvg.svg_types import SVGPath as picoSVGPath
+import picosvg.svg_pathops as pathops
+
+from fontTools.fontBuilder import FontBuilder
+from fontTools.svgLib.path import SVGPath as ftSVGPath
+from fontTools.pens.t2CharStringPen import T2CharStringPen
+from fontTools.pens.transformPen import TransformPen
+
+from fontTools.feaLib.builder import addOpenTypeFeatures
+from fontTools.ttLib import TTFont
+
+import glyphs_codepoints
+from create_lig import create_ligatures
+from font_preview import create_preview
+
+font_name = "nasin-linja"
+version = "1.0"
+
+EM      = 1700
+WIDTH   = 1150
+ASCENT  = 1350
+DESCENT = -350
+
+UL_POS =  -225
+UL_THICK = 150
+
+glyphs = {}
+metrics = {}
+
+cmap = {0x20: "space", 0x200B: "spaceTok", 0x3000: "fullSpaceTok"} | glyphs_codepoints.ASCII | {codepoint: f"{name}Tok" for codepoint, name in glyphs_codepoints.sp_total.items()}
+required_glyphs = [".notdef", ".null"]
+glyphs_order = required_glyphs + list(cmap.values()) + [".mark"]
+
+fb = FontBuilder(EM, isTTF=False)
+
+fb.setupGlyphOrder(glyphs_order)
+fb.setupCharacterMap(cmap)
+
+specialGlyphs = {
+    ".null": 0,
+    "spaceTok": 0,
+    "space": WIDTH / 2,
+    "fullSpaceTok": WIDTH,
+    ".mark": 0
+} | {f"{name}Tok": 0 for name in glyphs_codepoints.sp_control.values()}
+for special_glyph, width in specialGlyphs.items():
+    pen = T2CharStringPen(width, None)
+    glyphs[special_glyph] = pen.getCharString()
+    metrics[special_glyph] = (width, 0)
+
+
+def merge_svg_paths(svg):
+    paths = list(svg.shapes())
+    vb = svg.view_box()
+
+    merged = list(pathops.union(
+        [p.as_cmd_seq() for p in paths],
+        ["nonzero"] * len(paths)
+    ))
+
+    merged_path = picoSVGPath().from_commands(merged)
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 {vb.w} {vb.h}">
+                   <path d="{merged_path.d}"/>
+               </svg>'''
+
+
+def proc_svg(glyphs_):
+    for glyph, path in glyphs_:
+        exceptions = ["combCartTok", "cartTally1Tok", "cartTally2Tok", "cartTally3Tok", "cartTally4Tok", "cartTally5Tok"]
+
+        svg = SVG.parse(path).topicosvg(inplace=True)
+        vb = svg.view_box()
+
+        offset = -vb.w if glyph in exceptions else 0
+        width  =     0 if glyph in exceptions else vb.w
+
+        ft_svg = ftSVGPath.fromstring(merge_svg_paths(svg))
+
+        t2_pen = T2CharStringPen(width, None)
+
+        pen = TransformPen(t2_pen, (1, 0, 0, -1, offset, ASCENT) )
+
+        ft_svg.draw(pen)
+
+        glyphs[glyph] = t2_pen.getCharString()
+        metrics[glyph] = (width, 0)
+
+proc_svg(
+    [(   glyph,      f"glyphs/ASCII/{glyph}.svg")    for glyph in glyphs_codepoints.ASCII.values()] +
+    [(f"{glyph}Tok", f"glyphs/tokipona/{glyph}.svg") for glyph in glyphs_codepoints.sp_rendered.values()] +
+    [(".notdef",      "glyphs/.notdef.svg")]
+)
+
+
+fb.setupCFF(
+    psName         = f"{font_name}",
+    fontInfo       = {"UnderlinePosition": UL_POS, "UnderlineThickness": UL_THICK},
+    charStringsDict= glyphs,
+    privateDict    = {},
+)
+fb.setupNameTable({
+    "familyName":    {"en": f"{font_name}"},
+    "styleName":     {"en": "Regular"},
+    "uniqueFontIdentifier": f"{font_name}-Regular",
+    "fullName":             f"{font_name} Regular",
+    "psName":               f"{font_name}-Regular",
+
+    "version": f"Version {version}",
+})
+
+fb.setupHorizontalMetrics(metrics)
+fb.setupHorizontalHeader(
+    ascent  = ASCENT,
+    descent = DESCENT,
+    lineGap = 0,
+)
+fb.setupOS2(
+    sTypoAscender  = ASCENT,
+    sTypoDescender = DESCENT,
+    sTypoLineGap   = 0,
+    usWinAscent    = ASCENT,
+    usWinDescent   = abs(DESCENT),
+    fsSelection    = 0x40,
+)
+# fb.font["OS/2"].fsSelection |= (1 << 7)
+fb.setupPost(
+    underlinePosition  = UL_POS,
+    underlineThickness = UL_THICK,
+)
+
+fb.save(f"{font_name}.otf")
+
+create_ligatures()
+
+font = TTFont(f"{font_name}.otf")
+addOpenTypeFeatures(font, "ligatures.fea")
+font.save(f"{font_name}.otf")
+
+font = TTFont(f"{font_name}.otf")
+create_preview()

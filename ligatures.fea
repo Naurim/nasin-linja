@@ -1,0 +1,458 @@
+@lowerASCII = [ a b c d e f g h i j k l m n o p q r s t u v w x y z ];
+@upperASCII = [ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z ];
+@lettersASCII = [ @lowerASCII @upperASCII ];
+@lettersTok = [ a e i o u j k l m n p s t w ];
+@wordsTok = [ aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok sotoTok tejeTok teTok toTok aaTok aaaTok ooTok oooTok nnTok nnnTok sewi2Tok mu2Tok mute2Tok semeaTok ];
+@tallyMarks = [ cartTally1Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok ];
+@lettersBlock = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U W X Y Z ];
+
+@ANY = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z exclam quotedbl numberSign dollar percent ampersand quotesng parenLeft parenRight asterisk plus comma hyphen period slash zero one two three four five six seven eight nine colon semicolon less equal greater question at bracketLeft backslash bracketRight circum underscore grave braceLeft bar braceRight tilde period2 period3 aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok sotoTok tejeTok teTok toTok aaTok aaaTok ooTok oooTok nnTok nnnTok startCartTok endCartTok combCartTok cartTally1Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok dotTok dot2Tok dot3Tok colonTok longTok sewi2Tok mu2Tok mute2Tok semeaTok aLongTok aaLongTok aaaLongTok nLongTok nnLongTok nnnLongTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok space spaceTok fullSpaceTok ];
+
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@spaces = [ space tilde bar ];
+lookup spaces {
+    lookupflag 0;
+    ignore sub backslash @spaces';
+
+    sub space' by spaceTok;
+    sub tilde' by space;
+    sub bar'   by fullSpaceTok;
+} spaces;
+
+
+lookup periods {
+    lookupflag 0;
+    sub period period period by period3;
+    sub period period by period2;
+} periods;
+
+
+lookup tpWordsLig1 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok';
+    ignore sub @lettersTok' @lettersBlock;
+
+    sub a' by aTok;
+    sub e' by eTok;
+    sub o' by oTok;
+    sub n' by nTok;
+} tpWordsLig1;
+
+lookup tpWordsLig2 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersBlock;
+
+    sub e' n' by enTok;
+    sub j' o' by joTok;
+    sub k' o' by koTok;
+    sub l' a' by laTok;
+    sub l' i' by liTok;
+    sub m' a' by maTok;
+    sub m' i' by miTok;
+    sub m' u' by muTok;
+    sub n' i' by niTok;
+    sub p' i' by piTok;
+    sub t' u' by tuTok;
+    sub t' e' by teTok;
+    sub t' o' by toTok;
+    sub a' a' by aaTok;
+    sub o' o' by ooTok;
+    sub n' n' by nnTok;
+} tpWordsLig2;
+
+lookup tpWordsLig3 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersTok' @lettersBlock;
+
+    sub a' l' a' by alaTok;
+    sub a' l' e' by aleTok;
+    sub a' n' u' by anuTok;
+    sub i' j' o' by ijoTok;
+    sub i' k' e' by ikeTok;
+    sub i' l' o' by iloTok;
+    sub j' a' n' by janTok;
+    sub k' e' n' by kenTok;
+    sub k' o' n' by konTok;
+    sub l' e' n' by lenTok;
+    sub l' o' n' by lonTok;
+    sub m' u' n' by munTok;
+    sub o' n' a' by onaTok;
+    sub p' a' n' by panTok;
+    sub s' i' n' by sinTok;
+    sub t' a' n' by tanTok;
+    sub u' t' a' by utaTok;
+    sub w' a' n' by wanTok;
+    sub k' i' n' by kinTok;
+    sub o' k' o' by okoTok;
+    sub a' a' a' by aaaTok;
+    sub o' o' o' by oooTok;
+    sub n' n' n' by nnnTok;
+} tpWordsLig3;
+
+lookup tpWordsLig4 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersBlock;
+
+    sub a' n' p' a' by anpaTok;
+    sub a' n' t' e' by anteTok;
+    sub a' w' e' n' by awenTok;
+    sub e' s' u' n' by esunTok;
+    sub i' n' s' a' by insaTok;
+    sub j' a' k' i' by jakiTok;
+    sub j' e' l' o' by jeloTok;
+    sub k' a' l' a' by kalaTok;
+    sub k' a' m' a' by kamaTok;
+    sub k' a' s' i' by kasiTok;
+    sub k' i' l' i' by kiliTok;
+    sub k' u' l' e' by kuleTok;
+    sub k' u' t' e' by kuteTok;
+    sub l' a' p' e' by lapeTok;
+    sub l' a' s' o' by lasoTok;
+    sub l' a' w' a' by lawaTok;
+    sub l' e' t' e' by leteTok;
+    sub l' i' l' i' by liliTok;
+    sub l' i' p' u' by lipuTok;
+    sub l' o' j' e' by lojeTok;
+    sub l' u' k' a' by lukaTok;
+    sub l' u' p' a' by lupaTok;
+    sub m' a' m' a' by mamaTok;
+    sub m' a' n' i' by maniTok;
+    sub m' e' l' i' by meliTok;
+    sub m' i' j' e' by mijeTok;
+    sub m' o' k' u' by mokuTok;
+    sub m' o' l' i' by moliTok;
+    sub m' u' s' i' by musiTok;
+    sub m' u' t' e' by muteTok;
+    sub n' a' s' a' by nasaTok;
+    sub n' e' n' a' by nenaTok;
+    sub n' i' m' i' by nimiTok;
+    sub n' o' k' a' by nokaTok;
+    sub o' l' i' n' by olinTok;
+    sub o' p' e' n' by openTok;
+    sub p' a' l' i' by paliTok;
+    sub p' a' n' a' by panaTok;
+    sub p' i' n' i' by piniTok;
+    sub p' i' p' i' by pipiTok;
+    sub p' o' k' a' by pokaTok;
+    sub p' o' k' i' by pokiTok;
+    sub p' o' n' a' by ponaTok;
+    sub s' a' m' a' by samaTok;
+    sub s' e' l' i' by seliTok;
+    sub s' e' l' o' by seloTok;
+    sub s' e' m' e' by semeTok;
+    sub s' e' w' i' by sewiTok;
+    sub s' i' k' e' by sikeTok;
+    sub s' i' n' a' by sinaTok;
+    sub s' o' n' a' by sonaTok;
+    sub s' u' l' i' by suliTok;
+    sub s' u' n' o' by sunoTok;
+    sub s' u' p' a' by supaTok;
+    sub s' u' w' i' by suwiTok;
+    sub t' a' s' o' by tasoTok;
+    sub t' a' w' a' by tawaTok;
+    sub t' e' l' o' by teloTok;
+    sub t' o' k' i' by tokiTok;
+    sub t' o' m' o' by tomoTok;
+    sub u' n' p' a' by unpaTok;
+    sub w' a' l' o' by waloTok;
+    sub w' a' s' o' by wasoTok;
+    sub w' a' w' a' by wawaTok;
+    sub w' e' k' a' by wekaTok;
+    sub w' i' l' e' by wileTok;
+    sub l' e' k' o' by lekoTok;
+    sub s' o' k' o' by sokoTok;
+    sub k' i' k' i' by kikiTok;
+    sub s' o' t' o' by sotoTok;
+    sub t' e' j' e' by tejeTok;
+} tpWordsLig4;
+
+lookup tpWordsLig5 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersBlock;
+
+    sub a' k' e' s' i' by akesiTok;
+    sub a' l' a' s' a' by alasaTok;
+    sub k' i' w' e' n' by kiwenTok;
+    sub l' i' n' j' a' by linjaTok;
+    sub l' u' k' i' n' by lukinTok;
+    sub m' o' n' s' i' by monsiTok;
+    sub n' a' n' p' a' by nanpaTok;
+    sub n' a' s' i' n' by nasinTok;
+    sub p' i' l' i' n' by pilinTok;
+    sub t' e' n' p' o' by tenpoTok;
+    sub u' t' a' l' a' by utalaTok;
+    sub t' o' n' s' i' by tonsiTok;
+    sub s' e' m' e' a' by semeaTok;
+} tpWordsLig5;
+
+lookup tpWordsLig6 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersBlock;
+
+    sub k' a' l' a' m' a' by kalamaTok;
+    sub k' u' l' u' p' u' by kulupuTok;
+    sub p' a' k' a' l' a' by pakalaTok;
+    sub p' a' l' i' s' a' by palisaTok;
+    sub p' i' m' e' j' a' by pimejaTok;
+    sub s' i' j' e' l' o' by sijeloTok;
+    sub s' i' n' p' i' n' by sinpinTok;
+    sub s' o' w' e' l' i' by soweliTok;
+    sub n' a' m' a' k' o' by namakoTok;
+    sub k' i' p' i' s' i' by kipisiTok;
+    sub l' a' n' p' a' n' by lanpanTok;
+    sub m' a' j' u' n' a' by majunaTok;
+} tpWordsLig6;
+
+lookup tpWordsLig7 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersBlock;
+
+    sub k' e' p' e' k' e' n' by kepekenTok;
+    sub s' i' t' e' l' e' n' by sitelenTok;
+    sub m' o' n' s' u' t' a' by monsutaTok;
+} tpWordsLig7;
+
+lookup tpWordsLig8 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersBlock;
+
+    sub m' i' s' i' k' e' k' e' by misikekeTok;
+} tpWordsLig8;
+
+lookup tpWordsLig15 {
+    lookupflag 0;
+    ignore sub backslash @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+
+    ignore sub @lettersBlock @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok';
+    ignore sub @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersTok' @lettersBlock;
+
+    sub k' i' j' e' t' e' s' a' n' t' a' k' a' l' u' by kijetesantakaluTok;
+} tpWordsLig15;
+
+
+@wordsAlt = [ sewiTok muTok muteTok ];
+lookup alt {
+    lookupflag 0;
+    sub @wordsAlt two' by altTok;
+} alt;
+
+lookup dirs {
+    lookupflag 0;
+    sub niTok V' less' by dirSWTok;
+    sub niTok less' V' by dirSWTok;
+
+    sub niTok circum' less' by dirNWTok;
+    sub niTok less' circum' by dirNWTok;
+
+    sub niTok circum' greater' by dirNETok;
+    sub niTok greater' circum' by dirNETok;
+
+    sub niTok V' greater' by dirSETok;
+    sub niTok greater' V' by dirSETok;
+
+    sub niTok V'       by dirSTok;
+    sub niTok less'    by dirWTok;
+    sub niTok circum'  by dirNTok;
+    sub niTok greater' by dirETok;
+} dirs;
+
+
+lookup vars {
+    lookupflag 0;
+    sub sewiTok altTok by sewi2Tok;
+    sub muTok altTok by mu2Tok;
+    sub muteTok altTok by mute2Tok;
+
+    sub niTok dirSTok  by niSTok;
+    sub niTok dirSWTok by niSWTok;
+    sub niTok dirWTok  by niWTok;
+    sub niTok dirNWTok by niNWTok;
+    sub niTok dirNTok  by niNTok;
+    sub niTok dirNETok by niNETok;
+    sub niTok dirETok  by niETok;
+    sub niTok dirSETok by niSETok;
+} vars;
+
+
+lookup long {
+    lookupflag 0;
+    ignore sub backslash underscore';
+
+    sub underscore' by longTok;
+} long;
+
+lookup longGlyphs1 {
+    lookupflag 0;
+    sub aTok longTok by aLongTok;
+    sub aaTok longTok by aaLongTok;
+    sub aaaTok longTok by aaaLongTok;
+    sub nTok longTok by nLongTok;
+    sub nnTok longTok by nnLongTok;
+    sub nnnTok longTok by nnnLongTok;
+} longGlyphs1;
+
+lookup longGlyphs2 {
+    lookupflag 0;
+    sub aLongTok by aLongTok longTok;
+    sub aaLongTok by aaLongTok longTok;
+    sub aaaLongTok by aaaLongTok longTok;
+    sub nLongTok by nLongTok longTok;
+    sub nnLongTok by nnLongTok longTok;
+    sub nnnLongTok by nnnLongTok longTok;
+} longGlyphs2;
+
+
+@cartInput = [ bracketLeft equal bracketRight ];
+@cartContour = [ startCartTok combCartTok endCartTok];
+lookup cartouche {
+    lookupflag 0;
+    ignore sub backslash @cartInput';
+
+    sub bracketLeft' by startCartTok;
+    sub bracketRight' by endCartTok;
+    sub equal' by combCartTok;
+} cartouche;
+
+
+@latCont = [ @lettersASCII endCartTok ];
+lookup latCartScan {
+    lookupflag 0;
+    sub combCartTok .mark @lettersASCII' @latCont by @lettersASCII combCartTok .mark;
+    sub combCartTok .mark @lettersASCII' by @lettersASCII combCartTok .mark endCartTok;
+
+    ignore sub @lettersASCII @upperASCII';
+    ignore sub startCartTok @upperASCII';
+    ignore sub combCartTok @upperASCII';
+    ignore sub combCartTok spaceTok @upperASCII';
+    ignore sub combCartTok .mark @upperASCII';
+
+    ignore sub backslash @upperASCII';
+
+    sub @upperASCII' @latCont by startCartTok @upperASCII combCartTok .mark;
+    sub @upperASCII' by startCartTok @upperASCII combCartTok .mark endCartTok;
+} latCartScan;
+
+lookup latCartMarkCleanup {
+    lookupflag 0;
+    sub .mark by NULL;
+} latCartMarkCleanup;
+
+
+lookup backslashCleanup {
+    lookupflag 0;
+    sub backslash' backslash' by backslash;
+    sub backslash' by NULL;
+} backslashCleanup;
+
+
+@cartState = [ .mark @tallyMarks ];
+lookup cartScan {
+    lookupflag 0;
+    ignore sub startCartTok' @lettersASCII combCartTok;
+
+    ignore sub @cartState spaceTok' spaceTok';
+    ignore sub @cartState endCartTok';
+
+    sub startCartTok' by startCartTok .mark;
+
+    sub @cartState spaceTok' by spaceTok .mark;
+
+    sub @cartState period'  by dotTok   combCartTok .mark;
+    sub @cartState period2' by dot2Tok  combCartTok .mark;
+    sub @cartState period3' by dot3Tok  combCartTok .mark;
+    sub @cartState colon'   by colonTok combCartTok .mark;
+
+    sub .mark comma' comma' comma' comma' comma' by cartTally5Tok;
+    sub .mark comma' comma' comma' comma' by cartTally4Tok;
+    sub .mark comma' comma' comma' by cartTally3Tok;
+    sub .mark comma' comma' by cartTally2Tok;
+    sub .mark comma' by cartTally1Tok;
+
+    sub @cartState @ANY' by @ANY combCartTok .mark;
+} cartScan;
+
+
+lookup cartMarkCleanup {
+    lookupflag 0;
+    sub .mark by NULL;
+} cartMarkCleanup;
+
+
+
+feature liga {
+    script DFLT;
+        language dflt;
+        lookup spaces;
+        lookup periods;
+        lookup tpWordsLig1;
+        lookup tpWordsLig2;
+        lookup tpWordsLig3;
+        lookup tpWordsLig4;
+        lookup tpWordsLig5;
+        lookup tpWordsLig6;
+        lookup tpWordsLig7;
+        lookup tpWordsLig8;
+        lookup tpWordsLig15;
+        lookup alt;
+        lookup dirs;
+        lookup vars;
+        lookup long;
+        lookup longGlyphs1;
+        lookup longGlyphs2;
+        lookup cartouche;
+        lookup latCartScan;
+        lookup latCartMarkCleanup;
+        lookup backslashCleanup;
+        lookup cartScan;
+        lookup cartMarkCleanup;
+    script latn;
+        language dflt;
+        lookup spaces;
+        lookup periods;
+        lookup tpWordsLig1;
+        lookup tpWordsLig2;
+        lookup tpWordsLig3;
+        lookup tpWordsLig4;
+        lookup tpWordsLig5;
+        lookup tpWordsLig6;
+        lookup tpWordsLig7;
+        lookup tpWordsLig8;
+        lookup tpWordsLig15;
+        lookup alt;
+        lookup dirs;
+        lookup vars;
+        lookup long;
+        lookup longGlyphs1;
+        lookup longGlyphs2;
+        lookup cartouche;
+        lookup latCartScan;
+        lookup latCartMarkCleanup;
+        lookup backslashCleanup;
+        lookup cartScan;
+        lookup cartMarkCleanup;
+} liga;
