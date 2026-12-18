@@ -25,11 +25,11 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     showgrid="true"
-     inkscape:zoom="0.32"
-     inkscape:cx="131082.81"
-     inkscape:cy="2812.5"
-     inkscape:window-width="2054"
+     showgrid="false"
+     inkscape:zoom="0.26341463"
+     inkscape:cx="144692.04"
+     inkscape:cy="1890.5556"
+     inkscape:window-width="2059"
      inkscape:window-height="1414"
      inkscape:window-x="0"
      inkscape:window-y="0"
@@ -67,7 +67,7 @@
        opacity="0.14901961"
        empspacing="2"
        enabled="true"
-       visible="true" />
+       visible="false" />
     <inkscape:page
        x="2300"
        y="4.5474735e-13"
@@ -6723,15 +6723,14 @@
        id="path78-4"
        sodipodi:type="arc"
        sodipodi:cx="151835"
-       sodipodi:cy="-424.99954"
+       sodipodi:cy="1275.0004"
        sodipodi:rx="425.00037"
        sodipodi:ry="850.00079"
        sodipodi:start="3.1415927"
        sodipodi:end="6.2831853"
        sodipodi:open="true"
        sodipodi:arc-type="arc"
-       d="m 151410,-424.99954 a 425.00037,850.00079 0 0 1 425,-850.00076 425.00037,850.00079 0 0 1 425,850.00076"
-       transform="scale(1,-1)" />
+       d="m 151410,1275.0004 a 425.00037,850.00079 0 0 1 425,-850.00083 425.00037,850.00079 0 0 1 425,850.00083" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 162690,424.99995 v 849.99995 h 850 V 424.99995"
