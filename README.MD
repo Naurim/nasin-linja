@@ -4,7 +4,7 @@
 
 ![preview](preview.png)
 
-A font for **sitelen pona**. Latin-script text is turned into sitelen pona glyphs: just swap the font - every substitution is done by the font itself, much like [sitelen sa](https://jackhumbert.github.io/sitelen-sa/), no converter is needed.
+A font for **sitelen pona**. Latin-script text is turned into sitelen pona glyphs: just swap the font - every substitution is done by the font itself. Like [sitelen sa](https://jackhumbert.github.io/sitelen-sa/), it matches whole words, not just letter sequences.
 
 The input differs in places from sitelen pona [ASCII-input](https://sitelenpona.net/ascii.html). There are no combined glyphs except `seme`+`a` (typed simply as `semea`, with no extra combining mark).
 
