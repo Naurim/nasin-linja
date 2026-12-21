@@ -147,3 +147,7 @@ Developed with `Python 3.14.8`.
 python -m pip install -r requirements.txt
 python main.py
 ```
+
+## License
+
+Licensed under the [SIL Open Font License 1.1](OFL.txt)

@@ -27,6 +27,10 @@ DESCENT = -350
 UL_POS =  -225
 UL_THICK = 150
 
+COPYRIGHT = "Copyright (c) 2026 Naurim (https://github.com/Naurim)"
+LICENSE   = "Licensed under the SIL Open Font License, Version 1.1. https://openfontlicense.org"
+URL       = "https://openfontlicense.org"
+
 glyphs = {}
 metrics = {}
 
@@ -110,6 +114,10 @@ fb.setupNameTable({
     "fullName":             f"{font_name} Regular",
     "psName":               f"{font_name}-Regular",
 
+    "copyright":          COPYRIGHT,
+    "licenseDescription": LICENSE,
+    "licenseInfoURL":     URL,
+
     "version": f"Version {version}",
 })
 
@@ -126,6 +134,7 @@ fb.setupOS2(
     usWinAscent    = ASCENT,
     usWinDescent   = abs(DESCENT),
     fsSelection    = 0x40,
+    fsType         = 0,
 )
 # fb.font["OS/2"].fsSelection |= (1 << 7)
 fb.setupPost(

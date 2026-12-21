@@ -144,3 +144,7 @@
 python -m pip install -r requirements.txt
 python main.py
 ```
+
+## Лицензия
+
+Шрифт распространяется под лицензией [SIL Open Font License 1.1](OFL.txt)
