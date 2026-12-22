@@ -13,11 +13,12 @@ from fontTools.feaLib.builder import addOpenTypeFeatures
 from fontTools.ttLib import TTFont
 
 import glyphs_codepoints
+import glyphs_additionals
 from create_lig import create_ligatures
 from font_preview import create_preview
 
 font_name = "nasin-linja"
-version = "1.0"
+version = "pre 2.0"
 
 EM      = 1700
 WIDTH   = 1150
@@ -36,7 +37,9 @@ metrics = {}
 
 cmap = {0x20: "space", 0x200B: "spaceTok", 0x3000: "fullSpaceTok"} | glyphs_codepoints.ASCII | {codepoint: f"{name}Tok" for codepoint, name in glyphs_codepoints.sp_total.items()}
 required_glyphs = [".notdef", ".null"]
-glyphs_order = required_glyphs + list(cmap.values()) + [".mark"]
+glyphs_order = required_glyphs + list(cmap.values()) + glyphs_additionals.ASCII + [
+    f"{glyph}Tok" for glyph in glyphs_additionals.sp_total
+] + [".mark"]
 
 fb = FontBuilder(EM, isTTF=False)
 
@@ -49,7 +52,11 @@ specialGlyphs = {
     "space": WIDTH / 2,
     "fullSpaceTok": WIDTH,
     ".mark": 0
-} | {f"{name}Tok": 0 for name in glyphs_codepoints.sp_control.values()}
+} | {
+    f"{name}Tok": 0 for name in glyphs_codepoints.sp_control.values()
+} | {
+    f"{name}Tok": 0 for name in glyphs_additionals.sp_control
+}
 for special_glyph, width in specialGlyphs.items():
     pen = T2CharStringPen(width, None)
     glyphs[special_glyph] = pen.getCharString()
@@ -96,7 +103,9 @@ def proc_svg(glyphs_):
 
 proc_svg(
     [(   glyph,      f"glyphs/ASCII/{glyph}.svg")    for glyph in glyphs_codepoints.ASCII.values()] +
+    [(   glyph,      f"glyphs/ASCII/{glyph}.svg")    for glyph in glyphs_additionals.ASCII] +
     [(f"{glyph}Tok", f"glyphs/tokipona/{glyph}.svg") for glyph in glyphs_codepoints.sp_rendered.values()] +
+    [(f"{glyph}Tok", f"glyphs/tokipona/{glyph}.svg") for glyph in glyphs_additionals.sp_rendered] +
     [(".notdef",      "glyphs/.notdef.svg")]
 )
 

@@ -2,11 +2,10 @@
 @upperASCII = [ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z ];
 @lettersASCII = [ @lowerASCII @upperASCII ];
 @lettersTok = [ a e i o u j k l m n p s t w ];
-@wordsTok = [ aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok sotoTok tejeTok teTok toTok aaTok aaaTok ooTok oooTok nnTok nnnTok sewi2Tok mu2Tok mute2Tok semeaTok ];
 @tallyMarks = [ cartTally1Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok ];
 @lettersBlock = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U W X Y Z ];
 
-@ANY = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z exclam quotedbl numberSign dollar percent ampersand quotesng parenLeft parenRight asterisk plus comma hyphen period slash zero one two three four five six seven eight nine colon semicolon less equal greater question at bracketLeft backslash bracketRight circum underscore grave braceLeft bar braceRight tilde period2 period3 aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok sotoTok tejeTok teTok toTok aaTok aaaTok ooTok oooTok nnTok nnnTok startCartTok endCartTok combCartTok cartTally1Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok dotTok dot2Tok dot3Tok colonTok longTok sewi2Tok mu2Tok mute2Tok semeaTok aLongTok aaLongTok aaaLongTok nLongTok nnLongTok nnnLongTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok space spaceTok fullSpaceTok ];
+@ANY = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z exclam quotedbl numberSign dollar percent ampersand quotesng parenLeft parenRight asterisk plus comma hyphen period1 slash zero one two three four five six seven eight nine colon semicolon less equal greater question at bracketLeft backslash bracketRight circum underscore grave braceLeft bar braceRight tilde aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok teTok toTok startCartTok endCartTok combCartTok cartTally1Tok cartDot1Tok cartColonTok sewi2Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok cartDot2Tok cartDot3Tok longTok sotoTok tejeTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok mu2Tok mute2Tok semeaTok aaTok aaaTok ooTok oooTok nnTok nnnTok aLongTok aaLongTok aaaLongTok nLongTok nnLongTok nnnLongTok longTok space spaceTok fullSpaceTok ];
 
 languagesystem DFLT dflt;
 languagesystem latn dflt;
@@ -24,9 +23,22 @@ lookup spaces {
 
 lookup periods {
     lookupflag 0;
-    sub period period period by period3;
-    sub period period by period2;
+    sub period1 period1 period1 by period3;
+    sub period1 period1 by period2;
 } periods;
+
+
+lookup nasinSitelenKalama {
+    lookupflag 0;
+    sub cartDot1Tok cartDot1Tok cartDot1Tok by cartDot3Tok;
+    sub cartDot1Tok cartDot1Tok by cartDot2Tok;
+
+    sub .mark cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok by cartTally5Tok;
+    sub .mark cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok by cartTally4Tok;
+    sub .mark cartTally1Tok cartTally1Tok cartTally1Tok by cartTally3Tok;
+    sub .mark cartTally1Tok cartTally1Tok by cartTally2Tok;
+    sub .mark cartTally1Tok by cartTally1Tok;
+} nasinSitelenKalama;
 
 
 lookup tpWordsLig1 {
@@ -382,16 +394,18 @@ lookup cartScan {
 
     sub @cartState spaceTok' by spaceTok .mark;
 
-    sub @cartState period'  by dotTok   combCartTok .mark;
-    sub @cartState period2' by dot2Tok  combCartTok .mark;
-    sub @cartState period3' by dot3Tok  combCartTok .mark;
-    sub @cartState colon'   by colonTok combCartTok .mark;
+    sub .mark period3' by cartDot3Tok combCartTok .mark;
+    sub .mark period2' by cartDot2Tok combCartTok .mark;
+    sub .mark period1' by cartDot1Tok combCartTok .mark;
+    sub @cartState colon' by cartColonTok combCartTok .mark;
 
     sub .mark comma' comma' comma' comma' comma' by cartTally5Tok;
     sub .mark comma' comma' comma' comma' by cartTally4Tok;
     sub .mark comma' comma' comma' by cartTally3Tok;
     sub .mark comma' comma' by cartTally2Tok;
     sub .mark comma' by cartTally1Tok;
+
+    sub .mark @tallyMarks' by @tallyMarks;
 
     sub @cartState @ANY' by @ANY combCartTok .mark;
 } cartScan;
@@ -409,6 +423,7 @@ feature liga {
         language dflt;
         lookup spaces;
         lookup periods;
+        lookup nasinSitelenKalama;
         lookup tpWordsLig1;
         lookup tpWordsLig2;
         lookup tpWordsLig3;
@@ -434,6 +449,7 @@ feature liga {
         language dflt;
         lookup spaces;
         lookup periods;
+        lookup nasinSitelenKalama;
         lookup tpWordsLig1;
         lookup tpWordsLig2;
         lookup tpWordsLig3;

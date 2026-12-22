@@ -2,8 +2,15 @@ from pathlib import Path
 from textwrap import dedent
 
 import glyphs_codepoints
+import glyphs_additionals
 
-wordsTok = {f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_codepoints.sp.values()}
+wordsTok = {
+    f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_codepoints.sp.values()
+} | {
+    f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_additionals.sp + glyphs_additionals.sp_uniq_vars
+}
+
+del wordsTok["s' e' m' e' a' "]
 wordsTok["s' e' m' e' a' "] = "semeaTok"
 
 lowerASCII = [glyph for glyph in glyphs_codepoints.ASCII_lower.values()]
@@ -51,18 +58,20 @@ allWordsTok = (
       [f"{glyph}Tok" for glyph in glyphs_codepoints.sp.values()]
     + [f"{glyph}Tok" for glyph in glyphs_codepoints.sp_vars.values()]
 )
+#    @wordsTok = [ {" ".join(allWordsTok)} ];
+
 anyGlyphs = (
     [s for s in glyphs_codepoints.ASCII.values()]
     + [f"{glyph}Tok" for glyph in glyphs_codepoints.sp_rendered.values()]
-    + ["space", "spaceTok", "fullSpaceTok"]
+    + [f"{glyph}Tok" for glyph in glyphs_additionals.sp_rendered]
+    + ["longTok", "space", "spaceTok", "fullSpaceTok"]
 )
-#@ligMembers = [ @lettersASCII two less greater circum ];
+
 ligatures = dedent(f"""\
     @lowerASCII = [ {" ".join(glyph for glyph in lowerASCII)} ];
     @upperASCII = [ {" ".join(glyph for glyph in upperASCII)} ];
     @lettersASCII = [ @lowerASCII @upperASCII ];
     @lettersTok = [ a e i o u j k l m n p s t w ];
-    @wordsTok = [ {" ".join(allWordsTok)} ];
     @tallyMarks = [ {" ".join(f"cartTally{i}Tok" for i in range(1, 6))} ];
     @lettersBlock = [ {" ".join(l for l in lowerASCII + upperASCII if l != "V")} ];
 
@@ -85,7 +94,16 @@ ligatures = dedent(f"""\
 
     {create_lookup(
         "periods",
-        "\n        ".join(f"sub {"period "*i}by period{i};" for i in range(3, 1, -1))
+        "\n        ".join(f"sub {"period1 "*i}by period{i};" for i in range(3, 1, -1))
+    )}
+
+    {create_lookup(
+        "nasinSitelenKalama",
+        f"""
+        {"\n        ".join(f"sub {"cartDot1Tok "*i}by cartDot{i}Tok;" for i in range(3, 1, -1))}
+
+        {"\n        ".join(f"sub .mark {"cartTally1Tok "*i}by cartTally{i}Tok;" for i in range(5, 0, -1))}
+        """
     )}
 
     {"\n    ".join(create_words_lookup({
@@ -95,7 +113,8 @@ ligatures = dedent(f"""\
         }, length
     ) for length in sorted(set(seq.count("'") for seq in wordsTok)))}
 
-    @wordsAlt = [ {" ".join(f"{glyph[:-1]}Tok" for glyph in glyphs_codepoints.sp_vars.values() if glyph != "semea")} ];
+    @wordsAlt = [ {" ".join(f"{glyph[:-1]}Tok" for glyph in glyphs_codepoints.sp_vars.values())
+                  } {" ".join(f"{glyph[:-1]}Tok" for glyph in glyphs_additionals.sp_vars)} ];
     {create_lookup("alt", "sub @wordsAlt two' by altTok;")}
     {create_lookup(
         "dirs",
@@ -122,7 +141,8 @@ ligatures = dedent(f"""\
     {create_lookup(
         "vars",
         f"""
-        {"\n        ".join(f"sub {glyph[:-1]}Tok altTok by {glyph}Tok;" for glyph in glyphs_codepoints.sp_vars.values() if glyph != "semea")}
+        {"\n        ".join(f"sub {glyph[:-1]}Tok altTok by {glyph}Tok;" for glyph in glyphs_codepoints.sp_vars.values())}
+        {"\n        ".join(f"sub {glyph[:-1]}Tok altTok by {glyph}Tok;" for glyph in glyphs_additionals.sp_vars)}
 
         sub niTok dirSTok  by niSTok;
         sub niTok dirSWTok by niSWTok;
@@ -145,11 +165,11 @@ ligatures = dedent(f"""\
     )}
     {create_lookup(
         "longGlyphs1",
-        "\n        ".join(f"sub {glyph.replace("Long", "")}Tok longTok by {glyph}Tok;" for glyph in glyphs_codepoints.sp_long.values())
+        "\n        ".join(f"sub {glyph.replace("Long", "")}Tok longTok by {glyph}Tok;" for glyph in glyphs_additionals.sp_long)
     )}
     {create_lookup(
         "longGlyphs2",
-        "\n        ".join(f"sub {glyph}Tok by {glyph}Tok longTok;" for glyph in glyphs_codepoints.sp_long.values())
+        "\n        ".join(f"sub {glyph}Tok by {glyph}Tok longTok;" for glyph in glyphs_additionals.sp_long)
     )}
 
     @cartInput = [ bracketLeft equal bracketRight ];
@@ -207,12 +227,12 @@ ligatures = dedent(f"""\
 
         sub @cartState spaceTok' by spaceTok .mark;
 
-        sub @cartState period'  by dotTok   combCartTok .mark;
-        sub @cartState period2' by dot2Tok  combCartTok .mark;
-        sub @cartState period3' by dot3Tok  combCartTok .mark;
-        sub @cartState colon'   by colonTok combCartTok .mark;
+        {"\n        ".join(f"sub .mark period{i}' by cartDot{i}Tok combCartTok .mark;" for i in range(3, 0, -1))}
+        sub @cartState colon' by cartColonTok combCartTok .mark;
 
         {"\n        ".join(f"sub .mark {"comma' "*i}by cartTally{i}Tok;" for i in range(5, 0, -1))}
+
+        sub .mark @tallyMarks' by @tallyMarks;
 
         sub @cartState @ANY' by @ANY combCartTok .mark;
         """

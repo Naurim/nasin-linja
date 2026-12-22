@@ -10,7 +10,7 @@
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    sodipodi:docname="ASCII.svg"
    inkscape:export-batch-name=""
-   inkscape:export-batch-path="tokipona"
+   inkscape:export-batch-path="ASCII"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -26,9 +26,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="0.14144737"
-     inkscape:cx="38321.674"
-     inkscape:cy="2333.0233"
+     inkscape:zoom="0.062476182"
+     inkscape:cx="15549.926"
+     inkscape:cy="3593.3694"
      inkscape:window-width="2054"
      inkscape:window-height="1414"
      inkscape:window-x="0"
@@ -175,7 +175,7 @@
        id="page13"
        margin="350 75"
        bleed="0"
-       inkscape:label="period" />
+       inkscape:label="period1" />
     <inkscape:page
        x="16100"
        y="4.5474735e-13"

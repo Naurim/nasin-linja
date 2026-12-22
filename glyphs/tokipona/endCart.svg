@@ -13,20 +13,20 @@
      id="defs1" />
   <g
      id="layer1"
-     transform="translate(-240060,-1700.0007)">
+     transform="translate(-239060,-7.3896484e-4)">
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path149-4"
-       d="m -240485,2275.0215 a 425,425 0 0 1 425,-425"
+       d="m -239485,575.02161 a 425,425 0 0 1 425,-425"
        transform="scale(-1,1)" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path149-9-7"
-       d="m -240485,-2824.9819 a 425,425 0 0 1 425,-425"
+       d="m -239485,-1124.9821 a 425,425 0 0 1 425,-425"
        transform="scale(-1)" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 240485,2275.0187 v 549.9626"
+       d="m 239485,575.0188 v 549.9626"
        id="path150-8" />
   </g>
 </svg>

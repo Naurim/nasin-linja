@@ -13,18 +13,12 @@
      id="defs1" />
   <g
      id="layer1"
-     transform="translate(-247250,-7.8601052e-4)">
+     transform="translate(-242665,-7.8601052e-4)">
     <circle
        style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:175.001;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       id="path335-2-0-2-0-0-4-9-561"
-       cx="247825"
-       cy="443.74997"
-       r="140.625" />
-    <circle
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:175.001;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       id="path335-2-0-2-0-0-4-9-48"
-       cx="247825"
-       cy="1256.25"
+       id="path335-2-0-2-0-0-4-9-50"
+       cx="243240"
+       cy="849.99994"
        r="140.625" />
   </g>
 </svg>

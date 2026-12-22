@@ -26,10 +26,10 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="0.08"
-     inkscape:cx="2400"
-     inkscape:cy="4231.25"
-     inkscape:window-width="2059"
+     inkscape:zoom="0.092699975"
+     inkscape:cx="2939.5909"
+     inkscape:cy="3937.4337"
+     inkscape:window-width="2054"
      inkscape:window-height="1414"
      inkscape:window-x="0"
      inkscape:window-y="0"
@@ -130,7 +130,7 @@
        id="page351"
        margin="350 75"
        bleed="0"
-       inkscape:label="dot" />
+       inkscape:label="cartDot1" />
     <inkscape:page
        x="4425.5312"
        y="5548.8979"
@@ -139,7 +139,7 @@
        id="page352"
        margin="350 75"
        bleed="0"
-       inkscape:label="colon" />
+       inkscape:label="cartColon" />
     <inkscape:page
        x="4427.5"
        y="1848.8965"
@@ -148,7 +148,7 @@
        id="page409"
        margin="350 75"
        bleed="0"
-       inkscape:label="dot2" />
+       inkscape:label="cartDot2" />
     <inkscape:page
        x="4426.7812"
        y="3698.8984"
@@ -157,7 +157,7 @@
        id="page408"
        margin="350 75"
        bleed="0"
-       inkscape:label="dot3" />
+       inkscape:label="cartDot3" />
   </sodipodi:namedview>
   <defs
      id="defs1">

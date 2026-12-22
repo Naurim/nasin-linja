@@ -70,7 +70,7 @@ ASCII_non_alph = {
     0x2B: "plus",
     0x2C: "comma",
     0x2D: "hyphen",
-    0x2E: "period",
+    0x2E: "period1",
     0x2F: "slash",
     0x30: "zero",
     0x31: "one",
@@ -99,9 +99,6 @@ ASCII_non_alph = {
     0x7C: "bar",
     0x7D: "braceRight",
     0x7E: "tilde",
-
-    0x100000: "period2",
-    0x100001: "period3",
 }
 
 sp = {
@@ -241,79 +238,39 @@ sp = {
     0xF19A2: "majuna",
     0xF19A5: "kiki",
 #
-    0x10001C: "soto",
-    0x10001D: "teje",
-#
     0x300C: "te",
     0x300D: "to",
-
-    0x100021: "aa",
-    0x100022: "aaa",
-    0x100023: "oo",
-    0x100024: "ooo",
-    0x100025: "nn",
-    0x100026: "nnn",
 }
+
+#    0xF1993: "startPiExt",
+#    0xF1994: "combPiExt",
 
 sp_punc = {
     0xF1990: "startCart",
     0xF1991: "endCart",
     0xF1992: "combCart",
 
-    0x10000B: "cartTally1",
-    0x10000C: "cartTally2",
-    0x10000D: "cartTally3",
-    0x10000E: "cartTally4",
-    0x10000F: "cartTally5",
-    0x100010: "dot",
-    0x100011: "dot2",
-    0x100012: "dot3",
-    0x100013: "colon",
-
-    0x100027: "long",
+    0xF199C: "cartTally1",
+    0xF199D: "cartDot1",
+    0xF199E: "cartColon",
 }
 
 sp_control = {
-    0x100002: "alt",
-
-    0x100003: "dirS",
-    0x100004: "dirSW",
-    0x100005: "dirW",
-    0x100006: "dirNW",
-    0x100007: "dirN",
-    0x100008: "dirNE",
-    0x100009: "dirE",
-    0x10000A: "dirSE",
+    0x200D: "zwJoin",
+    0xF1995: "stackJoin",
+    0xF1996: "scaleJoin",
+#    0xF1997: "startExt",
+#    0xF1998: "endExt",
+#    0xF1999: "combExt",
+#    0xF1997: "startRevExt",
+#    0xF1998: "endRevExt",
 }
 
 sp_vars = {
     0xF198C:  "sewi2",
-    0x10001E: "mu2",
-    0x10001F: "mute2",
-    0x100020: "semea",
-}
-
-sp_long = {
-    0x100028: "aLong",
-    0x100029: "aaLong",
-    0x10002A: "aaaLong",
-    0x10002B: "nLong",
-    0x10002C: "nnLong",
-    0x10002D: "nnnLong",
-}
-
-sp_ni = {
-    0x100014: "niS",
-    0x100015: "niSW",
-    0x100016: "niW",
-    0x100017: "niNW",
-    0x100018: "niN",
-    0x100019: "niNE",
-    0x10001A: "niE",
-    0x10001B: "niSE",
 }
 
 ASCII = ASCII_lower | ASCII_upper | ASCII_non_alph
-sp_rendered = sp | sp_punc | sp_vars | sp_long | sp_ni
-sp_total = sp | sp_punc | sp_control | sp_vars | sp_long | sp_ni
+sp_rendered = sp | sp_punc | sp_vars
+sp_total = sp_control | sp_rendered
 total = ASCII | sp_total
