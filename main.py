@@ -39,7 +39,14 @@ cmap = {0x20: "space", 0x200B: "spaceTok", 0x3000: "fullSpaceTok"} | glyphs_code
 required_glyphs = [".notdef", ".null"]
 glyphs_order = required_glyphs + list(cmap.values()) + glyphs_additionals.ASCII + [
     f"{glyph}Tok" for glyph in glyphs_additionals.sp_total
+] + [
+    f"{glyph}StbtmTok" for glyph in glyphs_additionals.sp_scaled
+] + [
+    f"{glyph}SttopTok" for glyph in glyphs_additionals.sp_scaled
 ] + [".mark"]
+
+COMBINING = {"combCartTok"} | {f"cartTally{i}Tok" for i in range(1, 6)}
+STACK_DY = 297
 
 fb = FontBuilder(EM, isTTF=False)
 
@@ -80,34 +87,37 @@ def merge_svg_paths(svg):
                </svg>'''
 
 
-def proc_svg(glyphs_):
+def proc_svg(glyphs_, *, dy=0, shift_left=False, combining=COMBINING):
     for glyph, path in glyphs_:
-        exceptions = ["combCartTok", "cartTally1Tok", "cartTally2Tok", "cartTally3Tok", "cartTally4Tok", "cartTally5Tok"]
-
         svg = SVG.parse(path).topicosvg(inplace=True)
         vb = svg.view_box()
 
-        offset = -vb.w if glyph in exceptions else 0
-        width  =     0 if glyph in exceptions else vb.w
+        comb  = glyph in combining
+        width = 0 if comb else vb.w
+        dx    = -vb.w if comb or shift_left else 0
 
         ft_svg = ftSVGPath.fromstring(merge_svg_paths(svg))
 
         t2_pen = T2CharStringPen(width, None)
-
-        pen = TransformPen(t2_pen, (1, 0, 0, -1, offset, ASCENT) )
-
+        pen = TransformPen(t2_pen, (1, 0, 0, -1, dx, ASCENT + dy))
         ft_svg.draw(pen)
 
         glyphs[glyph] = t2_pen.getCharString()
         metrics[glyph] = (width, 0)
 
+def sources(names, folder, suffix=""):
+    return [(f"{n}{suffix}", f"glyphs/{folder}/{n}.svg") for n in names]
+
+
 proc_svg(
-    [(   glyph,      f"glyphs/ASCII/{glyph}.svg")    for glyph in glyphs_codepoints.ASCII.values()] +
-    [(   glyph,      f"glyphs/ASCII/{glyph}.svg")    for glyph in glyphs_additionals.ASCII] +
-    [(f"{glyph}Tok", f"glyphs/tokipona/{glyph}.svg") for glyph in glyphs_codepoints.sp_rendered.values()] +
-    [(f"{glyph}Tok", f"glyphs/tokipona/{glyph}.svg") for glyph in glyphs_additionals.sp_rendered] +
-    [(".notdef",      "glyphs/.notdef.svg")]
+    sources([*glyphs_codepoints.ASCII.values(), *glyphs_additionals.ASCII], "ASCII")
+    + sources([*glyphs_codepoints.sp_rendered.values(), *glyphs_additionals.sp_rendered], "tokipona", "Tok")
+    + [(".notdef", "glyphs/.notdef.svg")]
 )
+
+scaled = sources(glyphs_additionals.sp_scaled, "scaled")
+proc_svg([(f"{g}StbtmTok", p) for g, p in scaled], dy=-STACK_DY)
+proc_svg([(f"{g}SttopTok",  p) for g, p in scaled], dy=+STACK_DY, shift_left=True)
 
 
 fb.setupCFF(

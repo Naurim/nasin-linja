@@ -172,6 +172,24 @@ ligatures = dedent(f"""\
         "\n        ".join(f"sub {glyph}Tok by {glyph}Tok longTok;" for glyph in glyphs_additionals.sp_long)
     )}
 
+    @joiners = [ hyphen plus ampersand ];
+    {create_lookup(
+        "joins",
+        """
+        ignore sub backslash @joiners';
+
+        sub hyphen'    by stackJoinTok;
+        sub plus'      by scaleJoinTok;
+        sub ampersand' by zwJoinTok;
+        """
+    )}
+
+    @canStack = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];
+    @stackBottom = [ {" ".join(f"{glyph}StbtmTok" for glyph in glyphs_additionals.sp_scaled)} ];
+    @stackTop = [ {" ".join(f"{glyph}SttopTok" for glyph in glyphs_additionals.sp_scaled)} ];
+    {create_lookup("stackedBottom", "sub @canStack' stackJoinTok by @stackBottom;")}
+    {create_lookup("stackedTop", "sub stackJoinTok @canStack' by @stackTop;")}
+
     @cartInput = [ bracketLeft equal bracketRight ];
     @cartContour = [ startCartTok combCartTok endCartTok];
     {create_lookup(

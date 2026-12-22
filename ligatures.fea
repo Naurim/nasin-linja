@@ -339,6 +339,31 @@ lookup longGlyphs2 {
 } longGlyphs2;
 
 
+@joiners = [ hyphen plus ampersand ];
+lookup joins {
+    lookupflag 0;
+    ignore sub backslash @joiners';
+
+    sub hyphen'    by stackJoinTok;
+    sub plus'      by scaleJoinTok;
+    sub ampersand' by zwJoinTok;
+} joins;
+
+
+@canStack = [ sotoTok tejeTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok mute2Tok semeaTok aaTok aaaTok ooTok oooTok nnTok nnnTok aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok sotoTok tejeTok ];
+@stackBottom = [ sotoStbtmTok tejeStbtmTok niSStbtmTok niSWStbtmTok niWStbtmTok niNWStbtmTok niNStbtmTok niNEStbtmTok niEStbtmTok niSEStbtmTok mute2StbtmTok semeaStbtmTok aaStbtmTok aaaStbtmTok ooStbtmTok oooStbtmTok nnStbtmTok nnnStbtmTok aStbtmTok akesiStbtmTok alaStbtmTok alasaStbtmTok aleStbtmTok anpaStbtmTok anteStbtmTok anuStbtmTok awenStbtmTok eStbtmTok enStbtmTok esunStbtmTok ijoStbtmTok ikeStbtmTok iloStbtmTok insaStbtmTok jakiStbtmTok janStbtmTok jeloStbtmTok joStbtmTok kalaStbtmTok kalamaStbtmTok kamaStbtmTok kasiStbtmTok kenStbtmTok kepekenStbtmTok kiliStbtmTok kiwenStbtmTok koStbtmTok konStbtmTok kuleStbtmTok kulupuStbtmTok kuteStbtmTok laStbtmTok lapeStbtmTok lasoStbtmTok lawaStbtmTok lenStbtmTok leteStbtmTok liStbtmTok liliStbtmTok linjaStbtmTok lipuStbtmTok lojeStbtmTok lonStbtmTok lukaStbtmTok lukinStbtmTok lupaStbtmTok maStbtmTok mamaStbtmTok maniStbtmTok meliStbtmTok miStbtmTok mijeStbtmTok mokuStbtmTok moliStbtmTok monsiStbtmTok muStbtmTok munStbtmTok musiStbtmTok muteStbtmTok nanpaStbtmTok nasaStbtmTok nasinStbtmTok nenaStbtmTok niStbtmTok nimiStbtmTok nokaStbtmTok oStbtmTok olinStbtmTok onaStbtmTok openStbtmTok pakalaStbtmTok paliStbtmTok palisaStbtmTok panStbtmTok panaStbtmTok piStbtmTok pilinStbtmTok pimejaStbtmTok piniStbtmTok pipiStbtmTok pokaStbtmTok pokiStbtmTok ponaStbtmTok samaStbtmTok seliStbtmTok seloStbtmTok semeStbtmTok sewiStbtmTok sijeloStbtmTok sikeStbtmTok sinStbtmTok sinaStbtmTok sinpinStbtmTok sitelenStbtmTok sonaStbtmTok soweliStbtmTok suliStbtmTok sunoStbtmTok supaStbtmTok suwiStbtmTok tanStbtmTok tasoStbtmTok tawaStbtmTok teloStbtmTok tenpoStbtmTok tokiStbtmTok tomoStbtmTok tuStbtmTok unpaStbtmTok utaStbtmTok utalaStbtmTok waloStbtmTok wanStbtmTok wasoStbtmTok wawaStbtmTok wekaStbtmTok wileStbtmTok namakoStbtmTok kinStbtmTok okoStbtmTok kipisiStbtmTok lekoStbtmTok monsutaStbtmTok tonsiStbtmTok kijetesantakaluStbtmTok sokoStbtmTok lanpanStbtmTok nStbtmTok misikekeStbtmTok majunaStbtmTok kikiStbtmTok sotoStbtmTok tejeStbtmTok ];
+@stackTop = [ sotoSttopTok tejeSttopTok niSSttopTok niSWSttopTok niWSttopTok niNWSttopTok niNSttopTok niNESttopTok niESttopTok niSESttopTok mute2SttopTok semeaSttopTok aaSttopTok aaaSttopTok ooSttopTok oooSttopTok nnSttopTok nnnSttopTok aSttopTok akesiSttopTok alaSttopTok alasaSttopTok aleSttopTok anpaSttopTok anteSttopTok anuSttopTok awenSttopTok eSttopTok enSttopTok esunSttopTok ijoSttopTok ikeSttopTok iloSttopTok insaSttopTok jakiSttopTok janSttopTok jeloSttopTok joSttopTok kalaSttopTok kalamaSttopTok kamaSttopTok kasiSttopTok kenSttopTok kepekenSttopTok kiliSttopTok kiwenSttopTok koSttopTok konSttopTok kuleSttopTok kulupuSttopTok kuteSttopTok laSttopTok lapeSttopTok lasoSttopTok lawaSttopTok lenSttopTok leteSttopTok liSttopTok liliSttopTok linjaSttopTok lipuSttopTok lojeSttopTok lonSttopTok lukaSttopTok lukinSttopTok lupaSttopTok maSttopTok mamaSttopTok maniSttopTok meliSttopTok miSttopTok mijeSttopTok mokuSttopTok moliSttopTok monsiSttopTok muSttopTok munSttopTok musiSttopTok muteSttopTok nanpaSttopTok nasaSttopTok nasinSttopTok nenaSttopTok niSttopTok nimiSttopTok nokaSttopTok oSttopTok olinSttopTok onaSttopTok openSttopTok pakalaSttopTok paliSttopTok palisaSttopTok panSttopTok panaSttopTok piSttopTok pilinSttopTok pimejaSttopTok piniSttopTok pipiSttopTok pokaSttopTok pokiSttopTok ponaSttopTok samaSttopTok seliSttopTok seloSttopTok semeSttopTok sewiSttopTok sijeloSttopTok sikeSttopTok sinSttopTok sinaSttopTok sinpinSttopTok sitelenSttopTok sonaSttopTok soweliSttopTok suliSttopTok sunoSttopTok supaSttopTok suwiSttopTok tanSttopTok tasoSttopTok tawaSttopTok teloSttopTok tenpoSttopTok tokiSttopTok tomoSttopTok tuSttopTok unpaSttopTok utaSttopTok utalaSttopTok waloSttopTok wanSttopTok wasoSttopTok wawaSttopTok wekaSttopTok wileSttopTok namakoSttopTok kinSttopTok okoSttopTok kipisiSttopTok lekoSttopTok monsutaSttopTok tonsiSttopTok kijetesantakaluSttopTok sokoSttopTok lanpanSttopTok nSttopTok misikekeSttopTok majunaSttopTok kikiSttopTok sotoSttopTok tejeSttopTok ];
+lookup stackedBottom {
+    lookupflag 0;
+    sub @canStack' stackJoinTok by @stackBottom;
+} stackedBottom;
+
+lookup stackedTop {
+    lookupflag 0;
+    sub stackJoinTok @canStack' by @stackTop;
+} stackedTop;
+
+
 @cartInput = [ bracketLeft equal bracketRight ];
 @cartContour = [ startCartTok combCartTok endCartTok];
 lookup cartouche {
@@ -439,6 +464,9 @@ feature liga {
         lookup long;
         lookup longGlyphs1;
         lookup longGlyphs2;
+        lookup joins;
+        lookup stackedBottom;
+        lookup stackedTop;
         lookup cartouche;
         lookup latCartScan;
         lookup latCartMarkCleanup;
@@ -465,6 +493,9 @@ feature liga {
         lookup long;
         lookup longGlyphs1;
         lookup longGlyphs2;
+        lookup joins;
+        lookup stackedBottom;
+        lookup stackedTop;
         lookup cartouche;
         lookup latCartScan;
         lookup latCartMarkCleanup;

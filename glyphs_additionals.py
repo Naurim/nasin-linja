@@ -209,6 +209,9 @@ scaled = [
     "soto",
     "teje",
 ]
+sp_scaled = [glyph for glyph
+             in sp + sp_ni + sp_vars + sp_uniq_vars + scaled
+             if glyph not in ["mu2"]]
 sp_rendered = sp_punc + sp + sp_ni + sp_vars + sp_uniq_vars + sp_long # + scaled
 sp_total = sp_control + sp_rendered
 total = ASCII + sp_total
