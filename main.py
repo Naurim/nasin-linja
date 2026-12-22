@@ -87,14 +87,14 @@ def merge_svg_paths(svg):
                </svg>'''
 
 
-def proc_svg(glyphs_, *, dy=0, shift_left=False, combining=COMBINING):
+def proc_svg(glyphs_, *, dy=0, combining=False):
     for glyph, path in glyphs_:
         svg = SVG.parse(path).topicosvg(inplace=True)
         vb = svg.view_box()
 
-        comb  = glyph in combining
+        comb  = combining or glyph in COMBINING
         width = 0 if comb else vb.w
-        dx    = -vb.w if comb or shift_left else 0
+        dx    = -vb.w if comb else 0
 
         ft_svg = ftSVGPath.fromstring(merge_svg_paths(svg))
 
@@ -117,7 +117,7 @@ proc_svg(
 
 scaled = sources(glyphs_additionals.sp_scaled, "scaled")
 proc_svg([(f"{g}StbtmTok", p) for g, p in scaled], dy=-STACK_DY)
-proc_svg([(f"{g}SttopTok",  p) for g, p in scaled], dy=+STACK_DY, shift_left=True)
+proc_svg([(f"{g}SttopTok",  p) for g, p in scaled], dy=+STACK_DY, combining=True)
 
 
 fb.setupCFF(
