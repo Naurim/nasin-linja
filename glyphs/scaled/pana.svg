@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-169590,-7.9999999e-4)">
+    <circle
+       style="fill:#555555;fill-opacity:1;stroke:none;stroke-width:131.25;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path335-50-08-3-8-8"
+       cx="120697.88"
+       cy="119897.97"
+       r="36.94875"
+       transform="matrix(0.70710678,0.70710678,0.70710678,-0.70710678,0,0)" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 170126.95,565.62139 v 61.58182"
+       id="path80-15-7-9-3" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 170254.41,608.88836 -37.49,48.85614"
+       id="path80-15-7-75-3-3" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 169999.49,608.88828 37.49,48.85615"
+       id="path80-15-7-0-6-3" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path492-8-3-8-6-6"
+       d="m 169991.47,885.84149 a 135.47874,135.47874 0 0 1 135.48,-135.47874 135.47874,135.47874 0 0 1 135.48,135.47874" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 170262.43,885.84151 V 1021.3182"
+       id="path73-8" />
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 169917.57,996.69378 73.9,24.62652 V 885.84035"
+       id="path25-3" />
+  </g>
+</svg>
