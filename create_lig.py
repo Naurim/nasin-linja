@@ -4,14 +4,14 @@ from textwrap import dedent
 import glyphs_codepoints
 import glyphs_additionals
 
+GLYPH_WIDTH = 1150
+STACK_DY    = 297
+
 wordsTok = {
     f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_codepoints.sp.values()
 } | {
     f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_additionals.sp + glyphs_additionals.sp_uniq_vars
 }
-
-del wordsTok["s' e' m' e' a' "]
-wordsTok["s' e' m' e' a' "] = "semeaTok"
 
 lowerASCII = [glyph for glyph in glyphs_codepoints.ASCII_lower.values()]
 upperASCII = [glyph for glyph in glyphs_codepoints.ASCII_upper.values()]
@@ -185,10 +185,12 @@ ligatures = dedent(f"""\
     )}
 
     @canStack = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];
-    @stackBottom = [ {" ".join(f"{glyph}StbtmTok" for glyph in glyphs_additionals.sp_scaled)} ];
-    @stackTop = [ {" ".join(f"{glyph}SttopTok" for glyph in glyphs_additionals.sp_scaled)} ];
-    {create_lookup("stackedBottom", "sub @canStack' stackJoinTok by @stackBottom;")}
-    {create_lookup("stackedTop", "sub stackJoinTok @canStack' by @stackTop;")}
+    @scaled = [ {" ".join(f"{glyph}SclTok" for glyph in glyphs_additionals.sp_scaled)} ];
+
+    {create_lookup("stackedBottom", "sub @canStack' stackJoinTok by @scaled;")}
+    {create_lookup("stackedTop", "sub stackJoinTok @canStack' by @scaled;")}
+    {create_lookup("stackedBottomPos", f"pos @scaled' <0 {-STACK_DY} 0 0> stackJoinTok;", apply=False)}
+    {create_lookup("stackedTopPos", f"pos stackJoinTok @scaled' <{-GLYPH_WIDTH} {STACK_DY} {-GLYPH_WIDTH} 0>;", apply=False)}
 
     @cartInput = [ bracketLeft equal bracketRight ];
     @cartContour = [ startCartTok combCartTok endCartTok];
@@ -267,6 +269,17 @@ ligatures = dedent(f"""\
             language dflt;
             {"\n            ".join([f"lookup {lookup};" for lookup in lookups])}
     }} liga;
+
+    feature kern {{
+        script DFLT;
+            language dflt;
+            lookup stackedBottomPos;
+            lookup stackedTopPos;
+        script latn;
+            language dflt;
+            lookup stackedBottomPos;
+            lookup stackedTopPos;
+    }} kern;
 """)
 
 # sad, but this breaks with a line break

@@ -40,13 +40,10 @@ required_glyphs = [".notdef", ".null"]
 glyphs_order = required_glyphs + list(cmap.values()) + glyphs_additionals.ASCII + [
     f"{glyph}Tok" for glyph in glyphs_additionals.sp_total
 ] + [
-    f"{glyph}StbtmTok" for glyph in glyphs_additionals.sp_scaled
-] + [
-    f"{glyph}SttopTok" for glyph in glyphs_additionals.sp_scaled
+    f"{glyph}SclTok" for glyph in glyphs_additionals.sp_scaled
 ] + [".mark"]
 
 COMBINING = {"combCartTok"} | {f"cartTally{i}Tok" for i in range(1, 6)}
-STACK_DY = 297
 
 fb = FontBuilder(EM, isTTF=False)
 
@@ -112,13 +109,9 @@ def sources(names, folder, suffix=""):
 proc_svg(
     sources([*glyphs_codepoints.ASCII.values(), *glyphs_additionals.ASCII], "ASCII")
     + sources([*glyphs_codepoints.sp_rendered.values(), *glyphs_additionals.sp_rendered], "tokipona", "Tok")
+    + sources(glyphs_additionals.sp_scaled, "scaled", "SclTok")
     + [(".notdef", "glyphs/.notdef.svg")]
 )
-
-scaled = sources(glyphs_additionals.sp_scaled, "scaled")
-proc_svg([(f"{g}StbtmTok", p) for g, p in scaled], dy=-STACK_DY)
-proc_svg([(f"{g}SttopTok",  p) for g, p in scaled], dy=+STACK_DY, combining=True)
-
 
 fb.setupCFF(
     psName         = f"{font_name}",
