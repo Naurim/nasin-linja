@@ -8,9 +8,9 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="glyphs_comb.svg"
+   sodipodi:docname="glyphs_scaled.svg"
    inkscape:export-batch-name=""
-   inkscape:export-batch-path="tokipona"
+   inkscape:export-batch-path="scaled"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -26,9 +26,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="0.45254834"
-     inkscape:cx="37249.06"
-     inkscape:cy="1230.8077"
+     inkscape:zoom="0.66406413"
+     inkscape:cx="156952.46"
+     inkscape:cy="974.30349"
      inkscape:window-width="2059"
      inkscape:window-height="1414"
      inkscape:window-x="0"
@@ -1421,6 +1421,22 @@
   </sodipodi:namedview>
   <defs
      id="defs1">
+    <inkscape:path-effect
+       effect="mirror_symmetry"
+       start_point="202720,274.99826"
+       end_point="202720,1125.0069"
+       center_point="202720,700.00258"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="1.2"
+       lpesatellites=""
+       mode="free"
+       discard_orig_path="false"
+       fuse_paths="false"
+       oposite_fuse="false"
+       split_items="false"
+       split_open="false"
+       link_styles="false" />
     <inkscape:path-effect
        effect="pts2ellipse"
        id="path-effect393"
@@ -3093,6 +3109,21 @@
        draw_perspective_axes="false"
        rot_axes="0"
        draw_ori_path="false" />
+    <inkscape:path-effect
+       effect="pts2ellipse"
+       id="path-effect117-75"
+       is_visible="true"
+       lpeversion="1"
+       method="auto"
+       gen_arc="true"
+       arc_other="false"
+       slice_arc="false"
+       gen_isometric_frame="false"
+       draw_axes="false"
+       gen_perspective_frame="false"
+       draw_perspective_axes="false"
+       rot_axes="0"
+       draw_ori_path="false" />
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -3354,6 +3385,45 @@
        cy="3224.25"
        rx="481.25003"
        ry="481.24997" />
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path492-8-3-80-1"
+       cx="106990.28"
+       cy="2607.668"
+       rx="487.50006"
+       ry="487.5" />
+    <g
+       id="g1"
+       transform="translate(3115.6893,1727.9922)">
+      <ellipse
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="path492-8-3-80-1-6"
+         cx="105305"
+         cy="849.99994"
+         rx="506.25003"
+         ry="506.24997" />
+      <ellipse
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="path492-8-3-80-1-6-7"
+         cx="105305"
+         cy="849.99994"
+         rx="296.10751"
+         ry="296.10748" />
+    </g>
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path492-8-3-80-9"
+       cx="105283.12"
+       cy="2590.625"
+       rx="481.25003"
+       ry="481.24997" />
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path492-8-3-80-9-7"
+       cx="105305"
+       cy="3824.2681"
+       rx="500.00021"
+       ry="500.00015" />
     <ellipse
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path492-8-3-64"
@@ -5405,20 +5475,12 @@
        sodipodi:open="true" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:228.357;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 202295.01,274.99826 c 212.2,242.214 358.54,534.92206 424.99,850.00864"
+       d="m 202295.01,274.99826 c 212.2,242.214 358.54,534.92206 424.99,850.00864 m 424.99,-850.00864 c -212.2,242.214 -358.54,534.92206 -424.99,850.00864"
        id="path117"
        sodipodi:nodetypes="ccc"
        transform="matrix(0.49265,0,0,0.49265,102724.99,505.14368)"
        inkscape:original-d="m 202295.01,274.99825 324.99,525.00169 100,325.00696"
-       inkscape:path-effect="#path-effect117" />
-    <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:228.357;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 202295.01,274.99826 c 212.2,242.214 358.54,534.92206 424.99,850.00864"
-       id="path117-1"
-       sodipodi:nodetypes="ccc"
-       transform="matrix(-0.49265,0,0,0.49265,302465.01,505.14367)"
-       inkscape:original-d="m 202295.01,274.99825 324.99,525.00169 100,325.00696"
-       inkscape:path-effect="#path-effect117-7" />
+       inkscape:path-effect="#path-effect117;#path-effect1" />
     <circle
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path481-39-2-1-9"

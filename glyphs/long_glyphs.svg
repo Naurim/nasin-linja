@@ -26,10 +26,10 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="0.11284624"
-     inkscape:cx="3154.735"
-     inkscape:cy="2126.7877"
-     inkscape:window-width="2054"
+     inkscape:zoom="0.18578344"
+     inkscape:cx="2099.2183"
+     inkscape:cy="2524.4445"
+     inkscape:window-width="2059"
      inkscape:window-height="1414"
      inkscape:window-x="0"
      inkscape:window-y="0"
@@ -1923,32 +1923,32 @@
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path481-4-3"
        sodipodi:type="arc"
-       sodipodi:cx="48705"
+       sodipodi:cx="48664.996"
        sodipodi:cy="6199.9995"
        sodipodi:rx="175"
        sodipodi:ry="174.99998"
        sodipodi:start="3.1415927"
        sodipodi:end="0"
        sodipodi:arc-type="arc"
-       d="m 48530,6199.9995 a 175,174.99998 0 0 1 175,-175 175,174.99998 0 0 1 175,175"
+       d="m 48489.996,6199.9995 a 175,174.99998 0 0 1 175,-175 175,174.99998 0 0 1 175,175"
        sodipodi:open="true" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 48705,5449.9986 v 349.9999"
+       d="m 48664.995,5449.9986 v 349.9999"
        id="path482-5-3"
        inkscape:transform-center-y="-575.00002"
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
-       d="M 48880.01,6375.0055 V 6199.9987"
+       d="M 48840.005,6375.0055 V 6199.9987"
        id="path100-5" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
-       d="M 48530,6374.9985 V 6199.9917"
+       d="M 48489.995,6374.9985 V 6199.9917"
        id="path100-9-3" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
-       d="m 48880.01,6375.0055 399.99,-0.01"
+       d="m 48840.005,6375.0055 399.99,-0.01"
        id="path101"
        sodipodi:nodetypes="cc" />
     <path

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-82170,-5.5859378e-5)">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:112.501;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path353"
+       d="m 82640.281,1078.4026 a 104.68813,55.424015 0 0 1 -90.662,-27.712 104.68813,55.424015 0 0 1 0,-55.42403 104.68813,55.424015 0 0 1 90.662,-27.71201" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:112.501;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path353-1"
+       d="M 82640.281,764.33673 A 104.68813,104.68813 0 0 1 82744.969,659.6486" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 82849.679,708.91334 104.688,104.68813 -104.688,104.68812"
+       id="path375" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="M 82640.278,967.55458 V 764.33698"
+       id="path376" />
+    <circle
+       style="fill:#555555;fill-opacity:1;stroke:none;stroke-width:131.25;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path335-50-08-38-1-1-4"
+       cx="59346.113"
+       cy="57821.027"
+       r="36.94875"
+       transform="matrix(0.70710678,0.70710678,0.70710678,-0.70710678,0,0)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="M 82849.679,918.28959 V 1078.4005"
+       id="path378" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 82849.679,708.91334 104.688,104.68813 -104.688,104.68812"
+       id="path391" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:228.357;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 82744.953,424.99993 c 82.296,-0.38637 160.381,36.35068 212.55,100"
+       id="path393"
+       transform="matrix(0.49265,0,0,0.49265,41980.665,450.27213)" />
+    <path
+       d="m 82640.277,745.86144 v 135.47852 h 255.565 V 745.86144 Z"
+       style="stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round"
+       id="path31" />
+  </g>
+</svg>

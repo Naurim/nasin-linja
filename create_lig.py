@@ -4,7 +4,8 @@ from textwrap import dedent
 import glyphs_codepoints
 import glyphs_additionals
 
-GLYPH_WIDTH = 1150
+GLYPH_WIDTH  = 1150
+GLYPH_HEIGHT = 1700
 STACK_DY    = 297
 
 wordsTok = {
@@ -184,13 +185,100 @@ ligatures = dedent(f"""\
         """
     )}
 
-    @canStack = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];
-    @scaled = [ {" ".join(f"{glyph}SclTok" for glyph in glyphs_additionals.sp_scaled)} ];
+    @canComb = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];
+    @stacked = [ {" ".join(f"{glyph}StcTok" for glyph in glyphs_additionals.sp_scaled)} ];
+    @canOut  = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_outer)} ];
+    @outer   = [ {" ".join(f"{glyph}OutTok" for glyph in glyphs_additionals.sp_outer)} ];
+    @inner   = [ {" ".join(f"{glyph}InTok" for glyph in glyphs_additionals.sp_scaled)} ];
 
-    {create_lookup("stackedBottom", "sub @canStack' stackJoinTok by @scaled;")}
-    {create_lookup("stackedTop", "sub stackJoinTok @canStack' by @scaled;")}
-    {create_lookup("stackedBottomPos", f"pos @scaled' <0 {-STACK_DY} 0 0> stackJoinTok;", apply=False)}
-    {create_lookup("stackedTopPos", f"pos stackJoinTok @scaled' <{-GLYPH_WIDTH} {STACK_DY} {-GLYPH_WIDTH} 0>;", apply=False)}
+    {create_lookup("stackedBottom", "sub @canComb' stackJoinTok by @stacked;")}
+    {create_lookup("stackedTop", "sub stackJoinTok @canComb' by @stacked;")}
+    {create_lookup("stackedBottomPos", f"pos @stacked' <0 {-STACK_DY} {GLYPH_WIDTH} 0> stackJoinTok;", apply=False)}
+    {create_lookup("stackedTopPos", f"pos stackJoinTok @stacked' <{-GLYPH_WIDTH} {STACK_DY} 0 0>;", apply=False)}
+
+    {create_lookup("combOuter", "sub @canOut' scaleJoinTok by @outer;")}
+    {create_lookup("combInner", "sub scaleJoinTok @canComb' by @inner;")}
+    markClass @inner <anchor 0 0> @INSIDE;
+    {create_lookup(
+        "combOuterAnch",
+        """
+        pos base akesiOutTok   <anchor  0   -76>  mark @INSIDE;
+        pos base anpaOutTok    <anchor  0    223> mark @INSIDE;
+        pos base anteOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base anuOutTok     <anchor  0    278> mark @INSIDE;
+        pos base awenOutTok    <anchor  0   -278> mark @INSIDE;
+        pos base ijoOutTok     <anchor  0    0>   mark @INSIDE;
+        pos base ikeOutTok     <anchor  0   -168> mark @INSIDE;
+        pos base insaOutTok    <anchor  0    223> mark @INSIDE;
+        pos base janOutTok     <anchor  0    41>  mark @INSIDE;
+        pos base joOutTok      <anchor -5   -103> mark @INSIDE;
+        pos base kalaOutTok    <anchor  41   0>   mark @INSIDE;
+        pos base kalamaOutTok  <anchor  0   -84>  mark @INSIDE;
+        pos base kamaOutTok    <anchor  0   -278> mark @INSIDE;
+        pos base kiliOutTok    <anchor  0   -55>  mark @INSIDE;
+        pos base kiwenOutTok   <anchor  0    66>  mark @INSIDE;
+        pos base konOutTok     <anchor  0    0>   mark @INSIDE;
+        pos base lawaOutTok    <anchor -72   0>   mark @INSIDE;
+        pos base lenOutTok     <anchor  0    109> mark @INSIDE;
+        pos base lipuOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base lukaOutTok    <anchor  115 -91>  mark @INSIDE;
+        pos base lukinOutTok   <anchor  0    0>   mark @INSIDE;
+        pos base lupaOutTok    <anchor  0    278> mark @INSIDE;
+        pos base majunaOutTok  <anchor  0   -148> mark @INSIDE;
+        pos base mamaOutTok    <anchor  0    88>  mark @INSIDE;
+        pos base maniOutTok    <anchor  0   -41>  mark @INSIDE;
+        pos base miOutTok      <anchor  0    41>  mark @INSIDE;
+        pos base mijeOutTok    <anchor  0    41>  mark @INSIDE;
+        pos base monsiOutTok   <anchor  0    223> mark @INSIDE;
+        pos base muOutTok      <anchor  0   -41>  mark @INSIDE;
+        pos base musiOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base namakoOutTok  <anchor -11   94>  mark @INSIDE;
+        pos base nanpaOutTok   <anchor  0    0>   mark @INSIDE;
+        pos base nenaOutTok    <anchor  0   -278> mark @INSIDE;
+        pos base niOutTok      <anchor  0    0>   mark @INSIDE;
+        pos base nimiOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base olinOutTok    <anchor  0   -32>  mark @INSIDE;
+        pos base onaOutTok     <anchor  41   0>   mark @INSIDE;
+        pos base openOutTok    <anchor  0    278> mark @INSIDE;
+        pos base palisaOutTok  <anchor  0    0>   mark @INSIDE;
+        pos base panaOutTok    <anchor -11  -278> mark @INSIDE;
+        pos base piOutTok      <anchor -75   75>  mark @INSIDE;
+        pos base pilinOutTok   <anchor  0   -13>  mark @INSIDE;
+        pos base piOutTok      <anchor -113  75>  mark @INSIDE;
+        pos base pokiOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base ponaOutTok    <anchor  0    168> mark @INSIDE;
+        pos base samaOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base seloOutTok    <anchor  0   -278> mark @INSIDE;
+        pos base sewiOutTok    <anchor  0   -223> mark @INSIDE;
+        pos base sijeloOutTok  <anchor  0   -278> mark @INSIDE;
+        pos base sinOutTok     <anchor  0   -148> mark @INSIDE;
+        pos base sinaOutTok    <anchor  0   -41>  mark @INSIDE;
+        pos base sinpinOutTok  <anchor -223  0>   mark @INSIDE;
+        pos base sitelenOutTok <anchor  0    84>  mark @INSIDE;
+        pos base sokoOutTok    <anchor  0    53>  mark @INSIDE;
+        pos base sonaOutTok    <anchor  0   -109> mark @INSIDE;
+        pos base soweliOutTok  <anchor -49   128> mark @INSIDE;
+        pos base suliOutTok    <anchor  0    278> mark @INSIDE;
+        pos base sunoOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base tanOutTok     <anchor  41  -132> mark @INSIDE;
+        pos base tawaOutTok    <anchor  0   -278> mark @INSIDE;
+        pos base teloOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base tokiOutTok    <anchor  0   -46>  mark @INSIDE;
+        pos base tomoOutTok    <anchor  0   -134> mark @INSIDE;
+        pos base tonsiOutTok   <anchor  0    41>  mark @INSIDE;
+        pos base tuOutTok      <anchor  0    0>   mark @INSIDE;
+        pos base utaOutTok     <anchor  0    128> mark @INSIDE;
+        pos base wawaOutTok    <anchor  0   -41>  mark @INSIDE;
+        pos base wekaOutTok    <anchor  0    0>   mark @INSIDE;
+        pos base wileOutTok    <anchor  0    44>  mark @INSIDE;
+        pos base sotoOutTok    <anchor  112  0>   mark @INSIDE;
+        pos base tejeOutTok    <anchor -112  0>   mark @INSIDE;
+
+        pos base @canComb <anchor  0    0>   mark @INSIDE;
+        """
+        , apply=False
+    )}
+    {create_lookup("scaledCleanup", "sub scaleJoinTok by NULL;")}
 
     @cartInput = [ bracketLeft equal bracketRight ];
     @cartContour = [ startCartTok combCartTok endCartTok];
@@ -280,6 +368,15 @@ ligatures = dedent(f"""\
             lookup stackedBottomPos;
             lookup stackedTopPos;
     }} kern;
+
+    feature mark {{
+        script DFLT;
+            language dflt;
+            lookup combOuterAnch;
+        script latn;
+            language dflt;
+            lookup combOuterAnch;
+    }} mark;
 """)
 
 # sad, but this breaks with a line break

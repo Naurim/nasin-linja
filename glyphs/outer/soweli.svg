@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-200610,-9.9999994e-5)"
+     style="display:inline">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 201313.13,362.49469 -615.63,0.2844"
+       id="path79-83-0-6-2" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 200837.3,1081.2549 -139.8,-0.01 v 256.2594"
+       id="path79-83-0-6-2-8-5" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 201313.42,1081.2547 v 256.2504"
+       id="path79-83-0-6-2-8-5-2-68" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 201075.36,1081.2547 v 256.2504"
+       id="path79-83-0-6-2-8-5-2-68-3" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path116"
+       transform="scale(1,-1)"
+       d="m 201313.13,-1081.2547 a 359.38,359.38 0 0 1 359.38,359.38001 359.38,359.38 0 0 1 -359.38,359.38" />
+  </g>
+  <g
+     id="layer2"
+     style="display:none"
+     transform="translate(-155100)">
+    <rect
+       style="display:inline;fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="rect26-5-1-35-0-4-99"
+       width="418.75299"
+       height="418.7525"
+       x="512.49701"
+       y="155416.25"
+       transform="matrix(0,1,1,0,0,0)" />
+  </g>
+</svg>

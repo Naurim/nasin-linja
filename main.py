@@ -40,7 +40,11 @@ required_glyphs = [".notdef", ".null"]
 glyphs_order = required_glyphs + list(cmap.values()) + glyphs_additionals.ASCII + [
     f"{glyph}Tok" for glyph in glyphs_additionals.sp_total
 ] + [
-    f"{glyph}SclTok" for glyph in glyphs_additionals.sp_scaled
+    f"{glyph}OutTok" for glyph in glyphs_additionals.sp_outer
+] + [
+    f"{glyph}InTok" for glyph in glyphs_additionals.sp_scaled
+] + [
+    f"{glyph}StcTok" for glyph in glyphs_additionals.sp_scaled
 ] + [".mark"]
 
 COMBINING = {"combCartTok"} | {f"cartTally{i}Tok" for i in range(1, 6)}
@@ -84,13 +88,13 @@ def merge_svg_paths(svg):
                </svg>'''
 
 
-def proc_svg(glyphs_, *, dy=0, combining=False):
+def proc_svg(glyphs_, *, dy=0, combining=False, zeroWidth=False):
     for glyph, path in glyphs_:
         svg = SVG.parse(path).topicosvg(inplace=True)
         vb = svg.view_box()
 
         comb  = combining or glyph in COMBINING
-        width = 0 if comb else vb.w
+        width = 0 if comb or zeroWidth else vb.w
         dx    = -vb.w if comb else 0
 
         ft_svg = ftSVGPath.fromstring(merge_svg_paths(svg))
@@ -109,8 +113,13 @@ def sources(names, folder, suffix=""):
 proc_svg(
     sources([*glyphs_codepoints.ASCII.values(), *glyphs_additionals.ASCII], "ASCII")
     + sources([*glyphs_codepoints.sp_rendered.values(), *glyphs_additionals.sp_rendered], "tokipona", "Tok")
-    + sources(glyphs_additionals.sp_scaled, "scaled", "SclTok")
+    + sources(glyphs_additionals.sp_outer, "outer", "OutTok")
     + [(".notdef", "glyphs/.notdef.svg")]
+)
+proc_svg(
+    sources(glyphs_additionals.sp_scaled, "inner", "InTok")
+    + sources(glyphs_additionals.sp_scaled, "stacked", "StcTok")
+    , zeroWidth=True
 )
 
 fb.setupCFF(

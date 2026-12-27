@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1150"
+   height="1700"
+   viewBox="0 0 1150 1700.0001"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-145620,-5.5859378e-5)"
+     style="display:inline">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 146206.33,362.50012 v 34.12049"
+       id="path80-15-7" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 145866.77,416.42279 24.12,24.12683"
+       id="path80-15-7-2" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 146545.9,416.41727 -24.13,24.12683"
+       id="path80-15-7-0" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:130.07;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 145901.81,600 c 129.31,140.64599 189.21,331.60204 163.41,520.9069"
+       id="path102"
+       transform="matrix(1.1612361,0,0,1.1452704,-23718.946,53.758611)" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:130.07;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       d="m 146741.43,600.00964 c -76.95,309.6895 -357.14,525.52666 -676.21,520.89726"
+       id="path103"
+       transform="matrix(1.1612361,0,0,1.1452704,-23718.946,53.758611)" />
+  </g>
+  <g
+     id="layer2"
+     style="display:none"
+     transform="translate(-100110,4.4140622e-5)">
+    <rect
+       style="display:inline;fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="rect26-5-1-37-7-2"
+       width="418.75299"
+       height="418.7525"
+       x="546.61609"
+       y="-100905.7"
+       transform="rotate(90)" />
+  </g>
+</svg>

@@ -16,13 +16,8 @@
      transform="translate(-202020,-7.9999999e-4)">
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:228.357;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 202295.01,274.99826 c 212.2,242.214 358.54,534.92206 424.99,850.00864"
+       d="m 202295.01,274.99826 c 212.2,242.214 358.54,534.92206 424.99,850.00864 m 424.99,-850.00864 c -212.2,242.214 -358.54,534.92206 -424.99,850.00864"
        id="path117"
        transform="matrix(0.49265,0,0,0.49265,102724.99,505.14368)" />
-    <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:228.357;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 202295.01,274.99826 c 212.2,242.214 358.54,534.92206 424.99,850.00864"
-       id="path117-1"
-       transform="matrix(-0.49265,0,0,0.49265,302465.01,505.14367)" />
   </g>
 </svg>
