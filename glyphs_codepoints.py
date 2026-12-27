@@ -250,9 +250,9 @@ sp_punc = {
     0xF1991: "endCart",
     0xF1992: "combCart",
 
-    0xF199C: "cartTally1",
-    0xF199D: "cartDot1",
-    0xF199E: "cartColon",
+    0xF199C: "cartDot1",
+    0xF199D: "cartColon",
+    0xF199E: "cartTally1",
 }
 
 sp_control = {
