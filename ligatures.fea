@@ -356,6 +356,13 @@ lookup joins {
 @outer   = [ akesiOutTok anpaOutTok anteOutTok anuOutTok awenOutTok ijoOutTok ikeOutTok insaOutTok janOutTok joOutTok kalaOutTok kalamaOutTok kamaOutTok kiliOutTok kiwenOutTok konOutTok lawaOutTok lenOutTok lipuOutTok lukaOutTok lukinOutTok lupaOutTok majunaOutTok mamaOutTok maniOutTok miOutTok mijeOutTok monsiOutTok muOutTok musiOutTok namakoOutTok nanpaOutTok nenaOutTok niOutTok nimiOutTok olinOutTok onaOutTok openOutTok palisaOutTok panaOutTok piOutTok pilinOutTok pokaOutTok pokiOutTok ponaOutTok samaOutTok seloOutTok sewiOutTok sijeloOutTok sinOutTok sinaOutTok sinpinOutTok sitelenOutTok sokoOutTok sonaOutTok sotoOutTok soweliOutTok suliOutTok sunoOutTok tanOutTok tawaOutTok tejeOutTok teloOutTok tokiOutTok tomoOutTok tonsiOutTok tuOutTok utaOutTok wawaOutTok wekaOutTok wileOutTok ];
 @inner   = [ aInTok aaInTok aaaInTok akesiInTok alaInTok alasaInTok aleInTok anpaInTok anteInTok anuInTok awenInTok eInTok enInTok esunInTok ijoInTok ikeInTok iloInTok insaInTok jakiInTok janInTok jeloInTok joInTok kalaInTok kalamaInTok kamaInTok kasiInTok kenInTok kepekenInTok kijetesantakaluInTok kikiInTok kiliInTok kinInTok kipisiInTok kiwenInTok koInTok konInTok kuleInTok kulupuInTok kuteInTok laInTok lanpanInTok lapeInTok lasoInTok lawaInTok lekoInTok lenInTok leteInTok liInTok liliInTok linjaInTok lipuInTok lojeInTok lonInTok lukaInTok lukinInTok lupaInTok maInTok majunaInTok mamaInTok maniInTok meliInTok miInTok mijeInTok misikekeInTok mokuInTok moliInTok monsiInTok monsutaInTok muInTok munInTok musiInTok muteInTok mute2InTok nInTok namakoInTok nanpaInTok nasaInTok nasinInTok nenaInTok niInTok niEInTok niNInTok niNEInTok niNWInTok niSInTok niSEInTok niSWInTok niWInTok nimiInTok nnInTok nnnInTok nokaInTok oInTok okoInTok olinInTok onaInTok ooInTok oooInTok openInTok pakalaInTok paliInTok palisaInTok panInTok panaInTok piInTok pilinInTok pimejaInTok piniInTok pipiInTok pokaInTok pokiInTok ponaInTok samaInTok seliInTok seloInTok semeInTok semeaInTok sewiInTok sijeloInTok sikeInTok sinInTok sinaInTok sinpinInTok sitelenInTok sokoInTok sonaInTok sotoInTok soweliInTok suliInTok sunoInTok supaInTok suwiInTok tanInTok tasoInTok tawaInTok tejeInTok teloInTok tenpoInTok tokiInTok tomoInTok tonsiInTok tuInTok unpaInTok utaInTok utalaInTok waloInTok wanInTok wasoInTok wawaInTok wekaInTok wileInTok ];
 
+lookup preferredCombMethod {
+    lookupflag 0;
+    sub @canOut  zwJoinTok' by scaleJoinTok;
+    sub @canComb zwJoinTok' by stackJoinTok;
+} preferredCombMethod;
+
+
 lookup stackedBottom {
     lookupflag 0;
     sub @canComb' stackJoinTok by @stacked;
@@ -465,10 +472,10 @@ lookup combOuterAnch {
     pos base @canComb <anchor  0    0>   mark @INSIDE;
 } combOuterAnch;
 
-lookup scaledCleanup {
+lookup joinersCleanup {
     lookupflag 0;
     sub scaleJoinTok by NULL;
-} scaledCleanup;
+} joinersCleanup;
 
 
 @cartInput = [ bracketLeft equal bracketRight ];
@@ -572,11 +579,12 @@ feature liga {
         lookup longGlyphs1;
         lookup longGlyphs2;
         lookup joins;
+        lookup preferredCombMethod;
         lookup stackedBottom;
         lookup stackedTop;
         lookup combOuter;
         lookup combInner;
-        lookup scaledCleanup;
+        lookup joinersCleanup;
         lookup cartouche;
         lookup latCartScan;
         lookup latCartMarkCleanup;
@@ -604,11 +612,12 @@ feature liga {
         lookup longGlyphs1;
         lookup longGlyphs2;
         lookup joins;
+        lookup preferredCombMethod;
         lookup stackedBottom;
         lookup stackedTop;
         lookup combOuter;
         lookup combInner;
-        lookup scaledCleanup;
+        lookup joinersCleanup;
         lookup cartouche;
         lookup latCartScan;
         lookup latCartMarkCleanup;

@@ -191,6 +191,14 @@ ligatures = dedent(f"""\
     @outer   = [ {" ".join(f"{glyph}OutTok" for glyph in glyphs_additionals.sp_outer)} ];
     @inner   = [ {" ".join(f"{glyph}InTok" for glyph in glyphs_additionals.sp_scaled)} ];
 
+    {create_lookup(
+        "preferredCombMethod",
+        """
+        sub @canOut  zwJoinTok' by scaleJoinTok;
+        sub @canComb zwJoinTok' by stackJoinTok;
+        """
+    )}
+
     {create_lookup("stackedBottom", "sub @canComb' stackJoinTok by @stacked;")}
     {create_lookup("stackedTop", "sub stackJoinTok @canComb' by @stacked;")}
     {create_lookup("stackedBottomPos", f"pos @stacked' <0 {-STACK_DY} {GLYPH_WIDTH} 0> stackJoinTok;", apply=False)}
@@ -278,7 +286,7 @@ ligatures = dedent(f"""\
         """
         , apply=False
     )}
-    {create_lookup("scaledCleanup", "sub scaleJoinTok by NULL;")}
+    {create_lookup("joinersCleanup", "sub scaleJoinTok by NULL;")}
 
     @cartInput = [ bracketLeft equal bracketRight ];
     @cartContour = [ startCartTok combCartTok endCartTok];
