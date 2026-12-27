@@ -156,15 +156,17 @@ ligatures = dedent(f"""\
         """
     )}
 
-    @joiners = [ hyphen plus ampersand ];
+    @canComb = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];
+    @stacked = [ {" ".join(f"{glyph}StcTok" for glyph in glyphs_additionals.sp_scaled)} ];
+    @canOut  = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_outer)} ];
+    @outer   = [ {" ".join(f"{glyph}OutTok" for glyph in glyphs_additionals.sp_outer)} ];
+    @inner   = [ {" ".join(f"{glyph}InTok" for glyph in glyphs_additionals.sp_scaled)} ];
     {create_lookup(
         "joins",
         """
-        ignore sub backslash @joiners';
-
-        sub hyphen'    by stackJoinTok;
-        sub plus'      by scaleJoinTok;
-        sub ampersand' by zwJoinTok;
+        sub @canComb hyphen'    by stackJoinTok;
+        sub @canComb plus'      by scaleJoinTok;
+        sub @canComb ampersand' by zwJoinTok;
         """
     )}
 
@@ -200,12 +202,6 @@ ligatures = dedent(f"""\
         "longGlyphs2",
         "\n        ".join(f"sub {glyph}Tok by {glyph}Tok longTok;" for glyph in glyphs_additionals.sp_long)
     )}
-
-    @canComb = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];
-    @stacked = [ {" ".join(f"{glyph}StcTok" for glyph in glyphs_additionals.sp_scaled)} ];
-    @canOut  = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_outer)} ];
-    @outer   = [ {" ".join(f"{glyph}OutTok" for glyph in glyphs_additionals.sp_outer)} ];
-    @inner   = [ {" ".join(f"{glyph}InTok" for glyph in glyphs_additionals.sp_scaled)} ];
 
     {create_lookup(
         "preferredCombMethod",
@@ -364,7 +360,10 @@ ligatures = dedent(f"""\
 
         {"\n        ".join(f"sub .mark {"comma' "*i}by cartTally{i}Tok;" for i in range(5, 0, -1))}
 
-        sub .mark @tallyMarks' by @tallyMarks;
+        ignore sub @tallyMarks';
+
+        sub @cartState @outer @inner' by @inner combCartTok .mark;
+        sub @cartState @stacked stackJoinTok @stacked' by @stacked combCartTok .mark;
 
         sub @cartState @ANY' by @ANY combCartTok .mark;
         """
