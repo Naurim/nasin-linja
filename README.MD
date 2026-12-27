@@ -6,11 +6,11 @@
 
 A font for **sitelen pona**. Latin-script text is turned into sitelen pona glyphs: just swap the font - every substitution is done by the font itself. Like [sitelen sa](https://jackhumbert.github.io/sitelen-sa/), it matches whole words, not just letter sequences.
 
-The input differs in places from sitelen pona [ASCII-input](https://sitelenpona.net/ascii.html). There are no combined glyphs except `seme`+`a` (typed simply as `semea`, with no extra combining mark).
+The input differs in places from sitelen pona [ASCII-input](https://sitelenpona.net/ascii.html).
 
 ## Escaping
 
-Most automatic substitutions can be cancelled by putting a `\`(backslash) before the character or before the start of a word. `\\` renders as a single `\`.
+Most automatic substitutions can be cancelled by putting a `\` (backslash) before a character or before the start of a word. `\\` renders as a single `\`.
 
 | input | result |
 |---|---|
@@ -42,19 +42,45 @@ A word written in Latin script is replaced with a glyph, but only on an exact ma
 | `ni` | has no direction on its own, a direction must be added separately. |
 | `pu` | not present |
 
-## Alternative and combined glyphs
+## Alternative glyphs
 
 | input | glyph |
 |---|---|
 | `mu2` | alternative `mu` |
 | `mute2` | alternative `mute` |
 | `sewi2` | standard `sewi` |
+
+## Combined glyphs
+
+The following characters are used to combine glyphs:
+
+| input | method |
+|---|---|
+| `+` | nested combinations |
+| `-` | one glyph above another |
+| `&` | automatic choice or unique combinations (only `seme&a` for now) |
+
+Not every glyph renders correctly in nested combinations. `&` picks the nested combination on its own when the inner glyph won't overlap the outer glyph's outline; otherwise it stacks them.
+
+| input | result |
+|---|---|
+| `tomo+pona` | `tomo` outside, `pona` inside |
+| `tomo-pona` | `tomo` below, `pona` above |
+| `tomo&pona` | automatically chooses the nested combination |
+| `nasin+ike` | `nasin` outside, `ike` inside; `ike` overlaps the outline of `nasin` |
+| `nasin-ike` | `nasin` below, `ike` above |
+| `nasin&ike` | automatically chooses the stacked combination |
+
+### Unique combinations
+
+| input | glyph |
+|---|---|
 | `aa` / `aaa` | `a` with extra emitters |
 | `oo` / `ooo` | `o` with extra emitters |
 | `nn` / `nnn` | `n` with extra emitters |
-| `semea` | combined `seme` + `a` |
+| `seme&a` | unique `seme` + `a` combination |
 
-`seme a` with a space gives two separate glyphs. No other way of combining is supported at the moment.
+Glyphs with extra emitters are typed without any extra characters.
 
 ## Long `a` and `n`
 
@@ -82,7 +108,7 @@ A word written in Latin script is replaced with a glyph, but only on an exact ma
 | `ni^>` / `ni>^` | up-right |
 | `niV>` / `ni>V` | down-right |
 
-Unlike *ASCII-input*, `V` must be uppercase (a limitation of the way Latin script are turned into glyphs. On the other hand, all the other direction markers need Shift anyway).
+Unlike *ASCII-input*, `V` must be uppercase (a limitation of the way Latin script are turned into glyphs. On the other hand, all the other direction markers need `shift` anyway).
 
 ## Cartouches
 
@@ -93,7 +119,7 @@ Unlike *ASCII-input*, `V` must be uppercase (a limitation of the way Latin scrip
 | `=` | middle of a cartouche |
 | `[toki pona]` | a cartouche with content |
 
-A cartouche can hold anything: glyphs, Latin letters, digits, punctuation.
+A cartouche can hold anything: glyphs (including combined ones), Latin letters, digits, punctuation.
 
 ### Latin cartouches
 
@@ -101,8 +127,8 @@ Words that starts with a capital letter are automatically placed in a cartouche.
 
 | input | result |
 |---|---|
-| `Nalin` | cartouche “Nalin” |
-| `Lalala` | cartouche “Lalala” |
+| `Nalin` | cartouche "Nalin" |
+| `Lalala` | cartouche "Lalala" |
 | `A B` | two separate cartouches |
 | `aA` | no cartouche opens |
 | `\A` | a plain letter without a cartouche |
@@ -116,7 +142,7 @@ Words that starts with a capital letter are automatically placed in a cartouche.
 | `...` | three dots |
 | `:` | colon |
 
-Outside cartouches, dots and colons is ordinary punctuation.
+Outside cartouches, dots and colons are ordinary punctuation.
 
 ### [nasin sitelen kalama pi linja lili](https://sona.pona.la/wiki/nasin_sitelen_kalama_pi_linja_lili)
 

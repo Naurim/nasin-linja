@@ -18,7 +18,7 @@ SAMPLE = """\
 ~|| \\~ @#$%^&*- \\_ + \\= / \\\\
 ~||| <>() \\[ \\]{} | `'" 
 
-|||[| |, |,, |,,, |,,,, |,,,,, . .. ... :]mu2
+||||[|, ijo&wan,, . ijo&tu,,, .. ijo&mute,,,, ... ijo&ale,,,,, :]mu2
 
 a akesi ala alasa ale anpa ante anu awen e en esun ijo ike ilo insa jaki jan jelo
 jo kala kalama kama kasi ken kepeken kili kiwen ko kon kule kulupu kute la lape laso lawa len
@@ -29,7 +29,7 @@ sitelen sona soweli suli suno supa suwi tan taso tawa telo tenpo toki tomo tu un
 wan waso wawa weka wile namako kin oko kipisi leko monsuta tonsi kijetesantakalu soko lanpan n misikeke majuna kiki
 |||| soto teje | mute mute2 | sewi sewi2 | te|to
 
-|||||||| seme a \\= semea
+||||||| seme & a \\= seme&a
 
 ~|||| a aa aaa | a_ aa_ aaa_
 ~|||| n nn nnn | n_ nn_ nnn_
