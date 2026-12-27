@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="glyphs_scaled.svg"
+   sodipodi:docname="inner_glyphs.svg"
    inkscape:export-batch-name=""
    inkscape:export-batch-path="scaled"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -26,9 +26,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="0.66406413"
-     inkscape:cx="156952.46"
-     inkscape:cy="974.30349"
+     inkscape:zoom="0.073644307"
+     inkscape:cx="22248.834"
+     inkscape:cy="3883.5317"
      inkscape:window-width="2059"
      inkscape:window-height="1414"
      inkscape:window-x="0"
@@ -3339,17 +3339,6 @@
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 49114.377,640.62369 -418.753,418.75251"
        id="path486-9" />
-    <g
-       id="g7">
-      <path
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-         d="m 61485.504,2615.5051 456.99,456.99"
-         id="path486-8" />
-      <path
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-         d="m 61942.494,2615.5051 -456.99,456.99"
-         id="path486-9-9" />
-    </g>
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 50105.624,849.99992 h 418.752"
@@ -3378,13 +3367,6 @@
        cx="63005"
        cy="850.00037"
        r="209.3765" />
-    <ellipse
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       id="path492-8-3-80"
-       cx="63090.25"
-       cy="3224.25"
-       rx="481.25003"
-       ry="481.24997" />
     <ellipse
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path492-8-3-80-1"
@@ -3424,20 +3406,6 @@
        cy="3824.2681"
        rx="500.00021"
        ry="500.00015" />
-    <ellipse
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       id="path492-8-3-64"
-       cx="62698.32"
-       cy="2223.0369"
-       rx="219.12"
-       ry="219.12003" />
-    <ellipse
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       id="path492-8-3-1"
-       cx="63352.379"
-       cy="2373.8801"
-       rx="237.87001"
-       ry="237.87" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path492-8-3-8"

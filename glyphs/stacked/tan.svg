@@ -16,11 +16,11 @@
      transform="translate(-207660,-7.9999999e-4)">
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 208025.63,896.29351 80.05,80.05528 80.06,-80.05528"
+       d="m 207888.04,926.71336 132.66,132.66204 132.67,-132.66204"
        id="path121-8-3" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path123"
-       d="m 208105.68,893.00269 a 169.34843,169.34843 0 0 1 169.35,-169.34844 169.34843,169.34843 0 0 1 169.35,169.34844" />
+       d="m 208020.7,921.26007 a 280.63239,280.63239 0 0 1 280.63,-280.63238 280.63239,280.63239 0 0 1 280.63,280.63238" />
   </g>
 </svg>

@@ -18,19 +18,19 @@
        style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:131.25;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
        id="path335-2-0-2-0-0-4-9-15"
        cx="184265"
-       cy="1019.8998"
-       r="46.185936" />
+       cy="1042.7255"
+       r="54.148392" />
     <path
        style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       d="M 184265,862.87116 V 708.91407"
+       d="M 184265,858.62517 V 678.12588"
        id="path74" />
     <path
        style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       d="m 184360.59,895.32061 93.73,-122.14237"
+       d="m 184377.07,896.6689 109.89,-143.19971"
        id="path74-1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       d="m 184169.41,895.32061 -93.73,-122.14237"
+       d="m 184152.93,896.6689 -109.89,-143.19971"
        id="path74-5" />
   </g>
 </svg>

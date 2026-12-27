@@ -16,23 +16,23 @@
      transform="translate(-123060,-5.5859378e-5)">
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 123425.62,954.68711 h 61.58"
+       d="m 123216.24,1059.3722 h 123.16"
        id="path80" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 123844.38,954.68844 -61.59,-3e-4"
+       d="m 124053.75,1059.3748 -123.18,-6e-4"
        id="path80-1" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 123783.05,806.63715 -43.54,43.54492"
+       d="m 123931.09,763.27523 -87.07,87.08897"
        id="path80-5" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 123635,745.31144 v 61.58182"
+       d="M 123635,640.62503 V 763.78744"
        id="path80-15" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 123486.95,806.63601 43.54,43.54452"
+       d="m 123338.9,763.27295 87.08,87.08817"
        id="path80-9" />
   </g>
 </svg>

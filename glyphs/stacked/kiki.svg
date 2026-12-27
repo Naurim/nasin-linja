@@ -15,14 +15,14 @@
      id="layer1"
      transform="translate(-83580,-5.5859378e-5)">
     <path
-       style="fill:none;stroke:#000000;stroke-width:197.414;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       style="fill:none;stroke:#000000;stroke-width:172.004;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
        id="path7"
        d="m 84280,275 368.061,637.49992 -736.122,-2e-5 z"
-       transform="matrix(0.56887084,0,0,0.57086666,36210.566,511.04413)" />
+       transform="matrix(0.65156004,0,0,0.6565609,29241.52,460.16429)" />
     <path
-       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:263.219;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:236.151;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
        id="path8"
        d="m 84280,599.99995 86.603,149.99999 -173.206,-1e-5 z"
-       transform="matrix(0.56887084,0,0,0.57086666,36210.566,511.04413)" />
+       transform="matrix(0.63407482,0,0,0.6362994,30715.174,474.69065)" />
   </g>
 </svg>

@@ -15,14 +15,14 @@
      id="layer1"
      transform="translate(-111780,-5.5859378e-5)">
     <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:228.357;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:114.18;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 92740,699.99995 c -70.542,-47.71929 -112.805,-127.33399 -112.805,-212.49998 0,-85.16598 42.263,-164.78068 112.805,-212.49997"
        id="path49-4-0"
-       transform="matrix(0,-0.49265,0.49265,0,112010.15,46538.361)" />
+       transform="matrix(0,-0.98529015,0.98529015,0,111665.3,92225.808)" />
     <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:228.357;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:114.18;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 92740,699.99995 c -70.542,-47.71929 -112.805,-127.33399 -112.805,-212.49998 0,-85.16598 42.263,-164.78068 112.805,-212.49997"
        id="path49-0-7-7"
-       transform="matrix(0,0.49265,-0.49265,0,112699.86,-44838.361)" />
+       transform="matrix(0,0.98529015,-0.98529015,0,113044.71,-90525.808)" />
   </g>
 </svg>

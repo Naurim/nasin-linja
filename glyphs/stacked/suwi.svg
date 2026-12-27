@@ -16,17 +16,17 @@
      transform="translate(-206250,-7.9999999e-4)">
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 206615.62,821.29821 80.06,-80.05529 80.05,80.05529"
+       d="m 206548.1,796.05903 105.88,-105.87232 105.86,105.87232"
        id="path121" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 206874.26,821.29821 80.06,-80.05529 80.05,80.05529"
+       d="m 206890.15,796.05903 105.88,-105.87232 105.86,105.87232"
        id="path121-8" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:175;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
        id="path335-2-0-2-0-0-4-9-6-0"
        cx="206825"
-       cy="987.56787"
-       r="70.3125" />
+       cy="1015.949"
+       r="92.987579" />
   </g>
 </svg>

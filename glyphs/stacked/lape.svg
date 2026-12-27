@@ -15,13 +15,13 @@
      id="layer1"
      transform="translate(-100500,-5.5859378e-5)">
     <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:260.979;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:130.492;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 71790,499.99996 c 0,110.45695 -89.543,199.99999 -200,199.99999 -110.457,0 -200,-89.54304 -200,-199.99999 0,-110.45694 89.543,-199.99998 200,-199.99998 110.457,0 200,89.54304 200,199.99998 z"
        id="path517-4-7-2"
-       transform="matrix(0.43106878,0,0,0.43106874,70337.948,634.46558)" />
+       transform="matrix(0.86212463,0,0,0.86212455,39601.82,418.93769)" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 100865.62,849.99991 246.33,3e-5"
+       d="m 100656.24,849.99989 492.66,6e-5"
        id="path59" />
   </g>
 </svg>

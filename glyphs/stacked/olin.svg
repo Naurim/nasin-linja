@@ -17,30 +17,30 @@
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path98-6"
-       d="m 160086.52,833.87495 a 104.68813,104.68813 0 0 1 110.64,-90.79945 104.68813,104.68813 0 0 1 97.84,104.46399" />
+       d="m 160086.52,871.93812 a 104.68813,104.68813 0 0 1 110.64,-90.79945 104.68813,104.68813 0 0 1 97.84,104.46399" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        id="path98-9-0"
-       d="m 160295,847.53949 a 104.68813,104.68813 0 0 1 97.84,-104.46399 104.68813,104.68813 0 0 1 110.64,90.79944" />
+       d="m 160295,885.60266 a 104.68813,104.68813 0 0 1 97.84,-104.46399 104.68813,104.68813 0 0 1 110.64,90.79945" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 160295,565.61717 v 61.58182"
+       d="m 160295,603.68033 v 61.58182"
        id="path80-15-7-9" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 160422.46,608.88414 -37.49,48.85614"
+       d="m 160422.46,646.9473 -37.49,48.85614"
        id="path80-15-7-75-3" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 160167.54,608.88406 37.49,48.85615"
+       d="m 160167.54,646.94722 37.49,48.85615"
        id="path80-15-7-0-6" />
     <path
        style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       d="m 160086.52,833.87497 c -13.83,111.89364 208.48,187.43833 208.48,187.43833"
+       d="m 160086.52,871.93813 c -13.83,111.89364 208.48,187.43837 208.48,187.43837"
        id="path28" />
     <path
        style="fill:none;stroke:#000000;stroke-width:112.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       d="m 160503.48,833.87496 c 13.83,111.8936 -208.48,187.43834 -208.48,187.43834"
+       d="m 160503.48,871.93812 c 13.83,111.8936 -208.48,187.43838 -208.48,187.43838"
        id="path28-6" />
   </g>
 </svg>
