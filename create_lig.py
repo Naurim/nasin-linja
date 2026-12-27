@@ -11,7 +11,7 @@ STACK_DY    = 297
 wordsTok = {
     f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_codepoints.sp.values()
 } | {
-    f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_additionals.sp + glyphs_additionals.sp_uniq_vars
+    f"{"".join(l + "' " for l in glyph)}": f"{glyph}Tok" for glyph in glyphs_additionals.sp + glyphs_additionals.sp_emmiters
 }
 
 lowerASCII = [glyph for glyph in glyphs_codepoints.ASCII_lower.values()]
@@ -156,6 +156,34 @@ ligatures = dedent(f"""\
         """
     )}
 
+    @joiners = [ hyphen plus ampersand ];
+    {create_lookup(
+        "joins",
+        """
+        ignore sub backslash @joiners';
+
+        sub hyphen'    by stackJoinTok;
+        sub plus'      by scaleJoinTok;
+        sub ampersand' by zwJoinTok;
+        """
+    )}
+
+    {create_lookup(
+        "uniqComb",
+        """
+        sub aTok aTok aTok by aaaTok;
+        sub aTok aTok by aaTok;
+
+        sub oTok oTok oTok by oooTok;
+        sub oTok oTok by ooTok;
+
+        sub nTok nTok nTok by nnnTok;
+        sub nTok nTok by nnTok;
+
+        sub semeTok zwJoinTok aTok by semeaTok;
+        """
+    )}
+
     {create_lookup(
         "long",
         """
@@ -171,18 +199,6 @@ ligatures = dedent(f"""\
     {create_lookup(
         "longGlyphs2",
         "\n        ".join(f"sub {glyph}Tok by {glyph}Tok longTok;" for glyph in glyphs_additionals.sp_long)
-    )}
-
-    @joiners = [ hyphen plus ampersand ];
-    {create_lookup(
-        "joins",
-        """
-        ignore sub backslash @joiners';
-
-        sub hyphen'    by stackJoinTok;
-        sub plus'      by scaleJoinTok;
-        sub ampersand' by zwJoinTok;
-        """
     )}
 
     @canComb = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];

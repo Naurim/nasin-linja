@@ -49,15 +49,17 @@ sp_vars = [
     "mute2",
 ]
 
-sp_uniq_vars = [
-    "semea",
-
+sp_emmiters = [
     "aa",
     "aaa",
     "oo",
     "ooo",
     "nn",
     "nnn",
+]
+
+sp_uniq_vars = [
+    "semea",
 ]
 
 sp_long = [
@@ -297,6 +299,6 @@ sp_outer = sorted([
 sp_scaled = sorted([glyph for glyph
              in scaled + sp + sp_ni + sp_vars + sp_uniq_vars
              if glyph not in ["mu2"]])
-sp_rendered = sp_punc + sp + sp_ni + sp_vars + sp_uniq_vars + sp_long # + scaled
+sp_rendered = sp_punc + sp + sp_ni + sp_vars + sp_emmiters + sp_uniq_vars + sp_long # + scaled
 sp_total = sp_control + sp_rendered
 total = ASCII + sp_total
