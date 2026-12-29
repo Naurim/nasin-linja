@@ -64,7 +64,7 @@ allWordsTok = (
 anyGlyphs = (
     [s for s in glyphs_codepoints.ASCII.values()]
     + [f"{glyph}Tok" for glyph in glyphs_codepoints.sp_rendered.values()]
-    + [f"{glyph}Tok" for glyph in glyphs_additionals.sp_rendered]
+    + [f"{glyph}Tok" for glyph in glyphs_additionals.sp_rendered if glyph not in glyphs_additionals.sp_ext_total]
     + ["longTok", "space", "spaceTok", "fullSpaceTok"]
 )
 
@@ -264,7 +264,7 @@ ligatures = dedent(f"""\
         pos base panaOutTok    <anchor -11  -278> mark @INSIDE;
         pos base piOutTok      <anchor -75   75>  mark @INSIDE;
         pos base pilinOutTok   <anchor  0   -13>  mark @INSIDE;
-        pos base piOutTok      <anchor -113  75>  mark @INSIDE;
+        pos base pokaOutTok    <anchor -113  75>  mark @INSIDE;
         pos base pokiOutTok    <anchor  0    0>   mark @INSIDE;
         pos base ponaOutTok    <anchor  0    168> mark @INSIDE;
         pos base samaOutTok    <anchor  0    0>   mark @INSIDE;
@@ -310,6 +310,27 @@ ligatures = dedent(f"""\
         sub bracketLeft' by startCartTok;
         sub bracketRight' by endCartTok;
         sub equal' by combCartTok;
+        """
+    )}
+
+    @extOpen =  [ parenLeft  braceLeft ];
+    @extClose = [ parenRight braceRight ];
+    @extInput = [ @extOpen @extClose ];
+    {create_lookup(
+        "ext",
+        """
+        ignore sub backslash @extInput';
+
+        sub @extOpen'  by startExtTok;
+        sub @extClose' by endExtTok;
+        """
+    )}
+
+    {create_lookup(
+        "extRev",
+        """
+        sub startRevExtTok by startExtTok;
+        sub endRevExtTok   by endExtTok;
         """
     )}
 
@@ -371,6 +392,53 @@ ligatures = dedent(f"""\
 
     {create_lookup("cartMarkCleanup", "sub .mark by NULL;")}
 
+    @extExclude = [ spaceTok combCartTok combExtTok combPiExtTok ];
+    {create_lookup(
+        "extScan",
+        """
+        ignore sub .mark endExtTok';
+        sub startExtTok' by startExtTok .mark;
+
+        sub .mark @outer @inner' by @inner combExtTok .mark;
+        sub .mark @stacked stackJoinTok @stacked' by @stacked combExtTok .mark;
+
+        sub .mark @extExclude' by @extExclude .mark;
+
+        sub .mark @ANY' by @ANY combExtTok .mark;
+        """
+    )}
+    {create_lookup("extMarkCleanup", "sub .mark by NULL;")}
+
+    @canExtBoth  = [ {" ".join(f"{glyph.rstrip("Ext").rstrip("B")}Tok" for glyph in glyphs_additionals.sp_ext_both)} ];
+    @canExtRight = [ {" ".join(f"{glyph.rstrip("Ext").rstrip("R")}Tok" for glyph in glyphs_additionals.sp_ext_right)} ];
+    @canExtLeft  = [ {" ".join(f"{glyph.rstrip("Ext").rstrip("L")}Tok" for glyph in glyphs_additionals.sp_ext_left)} ];
+
+    @extBoth  = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_ext_both)} ];
+    @extRight = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_ext_right)} ];
+    @extLeft  = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_ext_left)} ];
+
+    {create_lookup(
+        "extGlyphs",
+        """
+        sub endExtTok @canExtBoth' startExtTok by @extBoth;
+        sub @canExtRight' startExtTok by @extRight;
+        sub endExtTok @canExtLeft' by @extLeft;
+        """
+    )}
+    {create_lookup(
+        "extCart",
+        """
+        sub startCartTok combExtTok' by combExtCartTok;
+        sub endCartTok   combExtTok' by combExtCartTok;
+        """
+    )}
+    {create_lookup(
+        "extAla",
+        """
+        sub [ combExtTok combExtCartTok ]' endExtTok [ alaBExtTok alaLExtTok ] by [ combExtALTok combExtALCartTok ];
+        sub [ alaBExtTok alaRExtTok ] startExtTok @ANY [ combExtTok combExtCartTok ]' by [ combExtARTok combExtARCartTok];
+        """
+    )}
 
     feature liga {{
         script DFLT;

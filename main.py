@@ -18,7 +18,7 @@ from create_lig import create_ligatures
 from font_preview import create_preview
 
 font_name = "nasin-linja"
-version = "2.0"
+version = "pre 3"
 
 EM      = 1700
 WIDTH   = 1150
@@ -47,7 +47,12 @@ glyphs_order = required_glyphs + list(cmap.values()) + glyphs_additionals.ASCII 
     f"{glyph}StcTok" for glyph in glyphs_additionals.sp_scaled
 ] + [".mark"]
 
-COMBINING = {"combCartTok"} | {f"cartTally{i}Tok" for i in range(1, 6)}
+COMBINING = [
+    f"{glyph}Tok" for glyph in
+    ["combCart", "combPiExt", "combExt"]
+    + glyphs_additionals.sp_ext_extra
+    + [f"cartTally{i}" for i in range(1, 6)]
+]
 
 fb = FontBuilder(EM, isTTF=False)
 

@@ -5,7 +5,7 @@
 @tallyMarks = [ cartTally1Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok ];
 @lettersBlock = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U W X Y Z ];
 
-@ANY = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z exclam quotedbl numberSign dollar percent ampersand quotesng parenLeft parenRight asterisk plus comma hyphen period1 slash zero one two three four five six seven eight nine colon semicolon less equal greater question at bracketLeft backslash bracketRight circum underscore grave braceLeft bar braceRight tilde aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok teTok toTok startCartTok endCartTok combCartTok cartTally1Tok cartDot1Tok cartColonTok sewi2Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok cartDot2Tok cartDot3Tok longTok sotoTok tejeTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok mu2Tok mute2Tok aaTok aaaTok ooTok oooTok nnTok nnnTok semeaTok aLongTok aaLongTok aaaLongTok nLongTok nnLongTok nnnLongTok longTok space spaceTok fullSpaceTok ];
+@ANY = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z exclam quotedbl numberSign dollar percent ampersand quotesng parenLeft parenRight asterisk plus comma hyphen period1 slash zero one two three four five six seven eight nine colon semicolon less equal greater question at bracketLeft backslash bracketRight circum underscore grave braceLeft bar braceRight tilde aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok teTok toTok startCartTok endCartTok combCartTok startPiExtTok combPiExtTok combExtTok cartTally1Tok cartDot1Tok cartColonTok sewi2Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok cartDot2Tok cartDot3Tok longTok sotoTok tejeTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok mu2Tok mute2Tok aaTok aaaTok ooTok oooTok nnTok nnnTok semeaTok aLongTok aaLongTok aaaLongTok nLongTok nnLongTok nnnLongTok longTok space spaceTok fullSpaceTok ];
 
 languagesystem DFLT dflt;
 languagesystem latn dflt;
@@ -449,7 +449,7 @@ lookup combOuterAnch {
     pos base panaOutTok    <anchor -11  -278> mark @INSIDE;
     pos base piOutTok      <anchor -75   75>  mark @INSIDE;
     pos base pilinOutTok   <anchor  0   -13>  mark @INSIDE;
-    pos base piOutTok      <anchor -113  75>  mark @INSIDE;
+    pos base pokaOutTok    <anchor -113  75>  mark @INSIDE;
     pos base pokiOutTok    <anchor  0    0>   mark @INSIDE;
     pos base ponaOutTok    <anchor  0    168> mark @INSIDE;
     pos base samaOutTok    <anchor  0    0>   mark @INSIDE;
@@ -498,6 +498,25 @@ lookup cartouche {
     sub bracketRight' by endCartTok;
     sub equal' by combCartTok;
 } cartouche;
+
+
+@extOpen =  [ parenLeft  braceLeft ];
+@extClose = [ parenRight braceRight ];
+@extInput = [ @extOpen @extClose ];
+lookup ext {
+    lookupflag 0;
+    ignore sub backslash @extInput';
+
+    sub @extOpen'  by startExtTok;
+    sub @extClose' by endExtTok;
+} ext;
+
+
+lookup extRev {
+    lookupflag 0;
+    sub startRevExtTok by startExtTok;
+    sub endRevExtTok   by endExtTok;
+} extRev;
 
 
 @latCont = [ @lettersASCII endCartTok ];
@@ -569,6 +588,53 @@ lookup cartMarkCleanup {
 } cartMarkCleanup;
 
 
+@extExclude = [ spaceTok combCartTok combExtTok combPiExtTok ];
+lookup extScan {
+    lookupflag 0;
+    ignore sub .mark endExtTok';
+    sub startExtTok' by startExtTok .mark;
+
+    sub .mark @outer @inner' by @inner combExtTok .mark;
+    sub .mark @stacked stackJoinTok @stacked' by @stacked combExtTok .mark;
+
+    sub .mark @extExclude' by @extExclude .mark;
+
+    sub .mark @ANY' by @ANY combExtTok .mark;
+} extScan;
+
+lookup extMarkCleanup {
+    lookupflag 0;
+    sub .mark by NULL;
+} extMarkCleanup;
+
+
+@canExtBoth  = [ alaTok anuTok awenTok samaTok ];
+@canExtRight = [ alaTok alasaTok anuTok awenTok kamaTok kenTok kepekenTok lonTok nanpaTok openTok piTok piniTok samaTok sonaTok tawaTok wileTok ];
+@canExtLeft  = [ alaTok anuTok awenTok kamaTok laTok samaTok ];
+
+@extBoth  = [ alaBExtTok anuBExtTok awenBExtTok samaBExtTok ];
+@extRight = [ alaRExtTok alasaExtTok anuRExtTok awenRExtTok kamaRExtTok kenExtTok kepekenExtTok lonExtTok nanpaExtTok openExtTok piExtTok piniExtTok samaRExtTok sonaExtTok tawaExtTok wileExtTok ];
+@extLeft  = [ alaLExtTok anuLExtTok awenLExtTok kamaLExtTok laExtTok samaLExtTok ];
+
+lookup extGlyphs {
+    lookupflag 0;
+    sub endExtTok @canExtBoth' startExtTok by @extBoth;
+    sub @canExtRight' startExtTok by @extRight;
+    sub endExtTok @canExtLeft' by @extLeft;
+} extGlyphs;
+
+lookup extCart {
+    lookupflag 0;
+    sub startCartTok combExtTok' by combExtCartTok;
+    sub endCartTok   combExtTok' by combExtCartTok;
+} extCart;
+
+lookup extAla {
+    lookupflag 0;
+    sub [ combExtTok combExtCartTok ]' endExtTok [ alaBExtTok alaLExtTok ] by [ combExtALTok combExtALCartTok ];
+    sub [ alaBExtTok alaRExtTok ] startExtTok @ANY [ combExtTok combExtCartTok ]' by [ combExtARTok combExtARCartTok];
+} extAla;
+
 
 feature liga {
     script DFLT;
@@ -600,11 +666,18 @@ feature liga {
         lookup combInner;
         lookup joinersCleanup;
         lookup cartouche;
+        lookup ext;
+        lookup extRev;
         lookup latCartScan;
         lookup latCartMarkCleanup;
         lookup backslashCleanup;
         lookup cartScan;
         lookup cartMarkCleanup;
+        lookup extScan;
+        lookup extMarkCleanup;
+        lookup extGlyphs;
+        lookup extCart;
+        lookup extAla;
     script latn;
         language dflt;
         lookup spaces;
@@ -634,11 +707,18 @@ feature liga {
         lookup combInner;
         lookup joinersCleanup;
         lookup cartouche;
+        lookup ext;
+        lookup extRev;
         lookup latCartScan;
         lookup latCartMarkCleanup;
         lookup backslashCleanup;
         lookup cartScan;
         lookup cartMarkCleanup;
+        lookup extScan;
+        lookup extMarkCleanup;
+        lookup extGlyphs;
+        lookup extCart;
+        lookup extAla;
 } liga;
 
 feature kern {

@@ -299,6 +299,52 @@ sp_outer = sorted([
 sp_scaled = sorted([glyph for glyph
              in scaled + sp + sp_ni + sp_vars + sp_uniq_vars
              if glyph not in ["mu2"]])
-sp_rendered = sp_punc + sp + sp_ni + sp_vars + sp_emmiters + sp_uniq_vars + sp_long # + scaled
+
+sp_ext_extra = [
+    "combExtAR",
+    "combExtAL",
+
+    "combExtCart",
+    "combExtARCart",
+    "combExtALCart",
+]
+
+sp_ext_right = [
+    "alaRExt",
+    "alasaExt",
+    "anuRExt",
+    "awenRExt",
+    "kamaRExt",
+    "kenExt",
+    "kepekenExt",
+    "lonExt",
+    "nanpaExt",
+    "openExt",
+    "piExt",
+    "piniExt",
+    "samaRExt",
+    "sonaExt",
+    "tawaExt",
+    "wileExt",
+]
+
+sp_ext_left = [
+    "alaLExt",
+    "anuLExt",
+    "awenLExt",
+    "kamaLExt",
+    "laExt",
+    "samaLExt",
+]
+sp_ext_both = [
+    "alaBExt",
+    "anuBExt",
+    "awenBExt",
+    "samaBExt",
+]
+
+sp_ext_total = sp_ext_extra + sp_ext_right + sp_ext_left + sp_ext_both
+
+sp_rendered = sp_punc + sp + sp_ni + sp_vars + sp_emmiters + sp_uniq_vars + sp_long + sp_ext_total
 sp_total = sp_control + sp_rendered
 total = ASCII + sp_total
