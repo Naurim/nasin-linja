@@ -500,23 +500,20 @@ lookup cartouche {
 } cartouche;
 
 
-@extOpen =  [ parenLeft  braceLeft ];
-@extClose = [ parenRight braceRight ];
-@extInput = [ @extOpen @extClose ];
-lookup ext {
+@extInput = [ parenLeft parenRight braceLeft braceRight ];
+lookup exts {
     lookupflag 0;
     ignore sub backslash @extInput';
 
-    sub @extOpen'  by startExtTok;
-    sub @extClose' by endExtTok;
-} ext;
+    sub parenLeft'  by startExtTok;
+    sub parenRight' by endExtTok;
 
+    sub braceLeft'  by startExtLowTok;
+    sub braceRight' by endExtLowTok;
 
-lookup extRev {
-    lookupflag 0;
-    sub startRevExtTok by startExtTok;
-    sub endRevExtTok   by endExtTok;
-} extRev;
+    sub startRevExtTok' by startExtTok;
+    sub endRevExtTok'   by endExtTok;
+} exts;
 
 
 @latCont = [ @lettersASCII endCartTok ];
@@ -588,7 +585,38 @@ lookup cartMarkCleanup {
 } cartMarkCleanup;
 
 
-@extExclude = [ spaceTok combCartTok combExtTok combPiExtTok ];
+@canExtBoth  = [ alaTok anuTok awenTok samaTok ];
+@canExtRight = [ alaTok alasaTok anuTok awenTok kamaTok kenTok kepekenTok lonTok nanpaTok openTok piTok piniTok samaTok sonaTok tanTok tawaTok wileTok ];
+@canExtLeft  = [ alaTok anuTok awenTok kamaTok laTok samaTok ];
+@canExtMid   = [ alaTok anuTok awenTok ];
+
+@extBoth  = [ alaBExtTok anuBExtTok awenBExtTok samaBExtTok ];
+@extRight = [ alaRExtTok alasaExtTok anuRExtTok awenRExtTok kamaRExtTok kenExtTok kepekenExtTok lonExtTok nanpaExtTok openExtTok piExtTok piniExtTok samaRExtTok sonaExtTok tanExtTok tawaExtTok wileExtTok ];
+@extLeft  = [ alaLExtTok anuLExtTok awenLExtTok kamaLExtTok laExtTok samaLExtTok ];
+
+@extLowBoth  = [ alaBExtLowTok anuBExtLowTok awenBExtLowTok samaBExtLowTok ];
+@extLowRight = [ alaRExtLowTok alasaExtLowTok anuRExtLowTok awenRExtLowTok kamaRExtLowTok kenExtLowTok kepekenExtLowTok lonExtLowTok nanpaExtLowTok openExtLowTok piExtLowTok piniExtLowTok samaRExtLowTok sonaExtLowTok tanExtLowTok tawaExtLowTok wileExtLowTok ];
+@extLowLeft  = [ alaLExtLowTok anuLExtLowTok awenLExtLowTok kamaLExtLowTok laExtLowTok samaLExtLowTok ];
+
+@extMidRight = [ alaRExtMidTok anuRExtMidTok awenRExtMidTok ];
+@extMidLeft  = [ alaLExtMidTok anuLExtMidTok awenLExtMidTok ];
+
+lookup extGlyphs {
+    lookupflag 0;
+    sub endExtTok    @canExtMid' startExtLowTok by @extMidRight;
+    sub endExtLowTok @canExtMid' startExtTok    by @extMidLeft;
+
+    sub endExtTok @canExtBoth' startExtTok by @extBoth;
+    sub @canExtRight' startExtTok by @extRight;
+    sub endExtTok @canExtLeft' by @extLeft;
+
+    sub endExtLowTok @canExtBoth' startExtLowTok by @extLowBoth;
+    sub @canExtRight' startExtLowTok by @extLowRight;
+    sub endExtLowTok @canExtLeft' by @extLowLeft;
+} extGlyphs;
+
+
+@extExclude = [ spaceTok combCartTok combExtTok combPiExtTok startExtLowTok endExtLowTok ];
 lookup extScan {
     lookupflag 0;
     ignore sub .mark endExtTok';
@@ -608,31 +636,57 @@ lookup extMarkCleanup {
 } extMarkCleanup;
 
 
-@canExtBoth  = [ alaTok anuTok awenTok samaTok ];
-@canExtRight = [ alaTok alasaTok anuTok awenTok kamaTok kenTok kepekenTok lonTok nanpaTok openTok piTok piniTok samaTok sonaTok tawaTok wileTok ];
-@canExtLeft  = [ alaTok anuTok awenTok kamaTok laTok samaTok ];
-
-@extBoth  = [ alaBExtTok anuBExtTok awenBExtTok samaBExtTok ];
-@extRight = [ alaRExtTok alasaExtTok anuRExtTok awenRExtTok kamaRExtTok kenExtTok kepekenExtTok lonExtTok nanpaExtTok openExtTok piExtTok piniExtTok samaRExtTok sonaExtTok tawaExtTok wileExtTok ];
-@extLeft  = [ alaLExtTok anuLExtTok awenLExtTok kamaLExtTok laExtTok samaLExtTok ];
-
-lookup extGlyphs {
+@extLowExclude = [ spaceTok startExtTok endExtTok combExtTok combPiExtTok combCartTok @tallyMarks ];
+@extLowANY = [ @ANY @extBoth @extRight @extLeft ];
+lookup extLowScan {
     lookupflag 0;
-    sub endExtTok @canExtBoth' startExtTok by @extBoth;
-    sub @canExtRight' startExtTok by @extRight;
-    sub endExtTok @canExtLeft' by @extLeft;
-} extGlyphs;
+    ignore sub .mark endExtLowTok';
+    sub startExtLowTok' by startExtLowTok .mark;
+
+    sub .mark @outer @inner' by @inner combExtLowTok .mark;
+    sub .mark @stacked stackJoinTok @stacked' by @stacked combExtLowTok .mark;
+
+    sub .mark @extLowExclude' by @extLowExclude .mark;
+
+    sub .mark @extLowANY' by @extLowANY combExtLowTok .mark;
+} extLowScan;
+
+lookup extLowMarkCleanup {
+    lookupflag 0;
+    sub .mark by NULL;
+} extLowMarkCleanup;
+
 
 lookup extCart {
     lookupflag 0;
     sub startCartTok combExtTok' by combExtCartTok;
     sub endCartTok   combExtTok' by combExtCartTok;
+
+    sub startCartTok combExtLowTok' by combExtLowCartTok;
+    sub endCartTok   combExtLowTok' by combExtLowCartTok;
+
+    sub startCartTok combExtLowCartTok combExtTok' by combExtCartTok;
+    sub endCartTok   combExtLowCartTok combExtTok' by combExtCartTok;
 } extCart;
 
+
+@alaExtRight = [ alaBExtTok alaRExtTok alaLExtMidTok ];
+@alaExtLeft  = [ alaBExtTok alaLExtTok alaRExtMidTok ];
+@alaExtRightLow = [ alaBExtLowTok alaRExtLowTok alaRExtMidTok ];
+@alaExtLeftLow  = [ alaBExtLowTok alaLExtLowTok alaLExtMidTok ];
+@extLines   = [ combExtTok combExtCartTok ];
+@extLinesAR = [ combExtARTok combExtARCartTok ];
+@extLinesAL = [ combExtALTok combExtALCartTok ];
+@extLinesLow   = [ combExtLowTok combExtLowCartTok ];
+@extLinesARLow = [ combExtARLowTok combExtARLowCartTok ];
+@extLinesALLow = [ combExtALLowTok combExtALLowCartTok ];
 lookup extAla {
     lookupflag 0;
-    sub [ combExtTok combExtCartTok ]' endExtTok [ alaBExtTok alaLExtTok ] by [ combExtALTok combExtALCartTok ];
-    sub [ alaBExtTok alaRExtTok ] startExtTok @ANY [ combExtTok combExtCartTok ]' by [ combExtARTok combExtARCartTok];
+    sub @alaExtRight    startExtTok    @ANY       @extLines'    by @extLinesAR;
+    sub @alaExtRightLow startExtLowTok @extLowANY @extLinesLow' by @extLinesARLow;
+
+    sub @extLines'    endExtTok    @alaExtLeft    by @extLinesAL;
+    sub @extLinesLow' endExtLowTok @alaExtLeftLow by @extLinesALLow;
 } extAla;
 
 
@@ -666,16 +720,17 @@ feature liga {
         lookup combInner;
         lookup joinersCleanup;
         lookup cartouche;
-        lookup ext;
-        lookup extRev;
+        lookup exts;
         lookup latCartScan;
         lookup latCartMarkCleanup;
         lookup backslashCleanup;
         lookup cartScan;
         lookup cartMarkCleanup;
+        lookup extGlyphs;
         lookup extScan;
         lookup extMarkCleanup;
-        lookup extGlyphs;
+        lookup extLowScan;
+        lookup extLowMarkCleanup;
         lookup extCart;
         lookup extAla;
     script latn;
@@ -707,16 +762,17 @@ feature liga {
         lookup combInner;
         lookup joinersCleanup;
         lookup cartouche;
-        lookup ext;
-        lookup extRev;
+        lookup exts;
         lookup latCartScan;
         lookup latCartMarkCleanup;
         lookup backslashCleanup;
         lookup cartScan;
         lookup cartMarkCleanup;
+        lookup extGlyphs;
         lookup extScan;
         lookup extMarkCleanup;
-        lookup extGlyphs;
+        lookup extLowScan;
+        lookup extLowMarkCleanup;
         lookup extCart;
         lookup extAla;
 } liga;

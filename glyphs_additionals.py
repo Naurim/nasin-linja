@@ -14,6 +14,9 @@ sp_control = [
     "dirNE",
     "dirE",
     "dirSE",
+
+    "startExtLow",
+    "endExtLow",
 ]
 
 sp_punc = [
@@ -307,6 +310,15 @@ sp_ext_extra = [
     "combExtCart",
     "combExtARCart",
     "combExtALCart",
+
+    "combExtLow",
+
+    "combExtARLow",
+    "combExtALLow",
+    
+    "combExtLowCart",
+    "combExtARLowCart",
+    "combExtALLowCart",
 ]
 
 sp_ext_right = [
@@ -324,10 +336,10 @@ sp_ext_right = [
     "piniExt",
     "samaRExt",
     "sonaExt",
+    "tanExt",
     "tawaExt",
     "wileExt",
 ]
-
 sp_ext_left = [
     "alaLExt",
     "anuLExt",
@@ -343,8 +355,56 @@ sp_ext_both = [
     "samaBExt",
 ]
 
-sp_ext_total = sp_ext_extra + sp_ext_right + sp_ext_left + sp_ext_both
+sp_ext_low_right = [
+    "alaRExtLow",
+    "alasaExtLow",
+    "anuRExtLow",
+    "awenRExtLow",
+    "kamaRExtLow",
+    "kenExtLow",
+    "kepekenExtLow",
+    "lonExtLow",
+    "nanpaExtLow",
+    "openExtLow",
+    "piExtLow",
+    "piniExtLow",
+    "samaRExtLow",
+    "sonaExtLow",
+    "tanExtLow",
+    "tawaExtLow",
+    "wileExtLow",
+]
+sp_ext_low_left = [
+    "alaLExtLow",
+    "anuLExtLow",
+    "awenLExtLow",
+    "kamaLExtLow",
+    "laExtLow",
+    "samaLExtLow",
+]
+sp_ext_low_both = [
+    "alaBExtLow",
+    "anuBExtLow",
+    "awenBExtLow",
+    "samaBExtLow",
+]
 
-sp_rendered = sp_punc + sp + sp_ni + sp_vars + sp_emmiters + sp_uniq_vars + sp_long + sp_ext_total
+sp_ext_mid_right = [
+    "alaRExtMid",
+    "anuRExtMid",
+    "awenRExtMid",
+]
+
+sp_ext_mid_left = [
+    "alaLExtMid",
+    "anuLExtMid",
+    "awenLExtMid",
+]
+
+sp_ext_total = sp_ext_extra + sp_ext_right + sp_ext_left + sp_ext_both
+sp_ext_low_total = sp_ext_low_right + sp_ext_low_left + sp_ext_low_both
+sp_ext_mid_total = sp_ext_mid_right + sp_ext_mid_left
+
+sp_rendered = sp_punc + sp + sp_ni + sp_vars + sp_emmiters + sp_uniq_vars + sp_long + sp_ext_total + sp_ext_low_total + sp_ext_mid_total
 sp_total = sp_control + sp_rendered
 total = ASCII + sp_total
