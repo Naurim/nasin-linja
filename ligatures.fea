@@ -33,11 +33,10 @@ lookup nasinSitelenKalama {
     sub cartDot1Tok cartDot1Tok cartDot1Tok by cartDot3Tok;
     sub cartDot1Tok cartDot1Tok by cartDot2Tok;
 
-    sub .mark cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok by cartTally5Tok;
-    sub .mark cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok by cartTally4Tok;
-    sub .mark cartTally1Tok cartTally1Tok cartTally1Tok by cartTally3Tok;
-    sub .mark cartTally1Tok cartTally1Tok by cartTally2Tok;
-    sub .mark cartTally1Tok by cartTally1Tok;
+    sub cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok by cartTally5Tok;
+    sub cartTally1Tok cartTally1Tok cartTally1Tok cartTally1Tok by cartTally4Tok;
+    sub cartTally1Tok cartTally1Tok cartTally1Tok by cartTally3Tok;
+    sub cartTally1Tok cartTally1Tok by cartTally2Tok;
 } nasinSitelenKalama;
 
 

@@ -104,7 +104,7 @@ ligatures = dedent(f"""\
         f"""
         {"\n        ".join(f"sub {"cartDot1Tok "*i}by cartDot{i}Tok;" for i in range(3, 1, -1))}
 
-        {"\n        ".join(f"sub .mark {"cartTally1Tok "*i}by cartTally{i}Tok;" for i in range(5, 0, -1))}
+        {"\n        ".join(f"sub {"cartTally1Tok "*i}by cartTally{i}Tok;" for i in range(5, 1, -1))}
         """
     )}
 
