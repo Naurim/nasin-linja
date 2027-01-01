@@ -421,7 +421,7 @@ ligatures = dedent(f"""\
         """
     )}
 
-    @extExclude = [ spaceTok combCartTok combExtTok combPiExtTok startExtLowTok endExtLowTok ];
+    @extExclude = [ spaceTok combCartTok @tallyMarks combExtTok combPiExtTok startExtLowTok endExtLowTok ];
     {create_lookup(
         "extScan",
         """
@@ -483,6 +483,8 @@ ligatures = dedent(f"""\
     {create_lookup(
         "extAla",
         """
+        sub @alaExtRight @extLinesLow startExtTok @ANY @extLinesLow @extLines' by @extLinesAR;
+
         sub @alaExtRight    startExtTok    @ANY       @extLines'    by @extLinesAR;
         sub @alaExtRightLow startExtLowTok @extLowANY @extLinesLow' by @extLinesARLow;
 

@@ -616,7 +616,7 @@ lookup extGlyphs {
 } extGlyphs;
 
 
-@extExclude = [ spaceTok combCartTok combExtTok combPiExtTok startExtLowTok endExtLowTok ];
+@extExclude = [ spaceTok combCartTok @tallyMarks combExtTok combPiExtTok startExtLowTok endExtLowTok ];
 lookup extScan {
     lookupflag 0;
     ignore sub .mark endExtTok';
@@ -682,6 +682,8 @@ lookup extCart {
 @extLinesALLow = [ combExtALLowTok combExtALLowCartTok ];
 lookup extAla {
     lookupflag 0;
+    sub @alaExtRight @extLinesLow startExtTok @ANY @extLinesLow @extLines' by @extLinesAR;
+
     sub @alaExtRight    startExtTok    @ANY       @extLines'    by @extLinesAR;
     sub @alaExtRightLow startExtLowTok @extLowANY @extLinesLow' by @extLinesARLow;
 
