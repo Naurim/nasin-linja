@@ -15,20 +15,20 @@ from fontTools.ttLib import TTFont
 import glyphs_codepoints
 import glyphs_additionals
 from create_lig import create_ligatures
-from font_preview import create_preview
+from font_preview import main as create_preview
 
 font_name = "nasin-linja"
-version = "2.1"
+version = "3.0"
 
-EM      = 1700
+EM      = 1150
 WIDTH   = 1150
-ASCENT  = 1350
-DESCENT = -350
+ASCENT  = 1425
+DESCENT = -500
 
-UL_POS =  -225
+UL_POS =  -575
 UL_THICK = 150
 
-COPYRIGHT = "Copyright (c) 2026 Naurim (https://github.com/Naurim)"
+COPYRIGHT = "Copyright (c) 2026-2027 Naurim (https://github.com/Naurim)"
 LICENSE   = "Licensed under the SIL Open Font License, Version 1.1. https://openfontlicense.org"
 URL       = "https://openfontlicense.org"
 
@@ -47,7 +47,12 @@ glyphs_order = required_glyphs + list(cmap.values()) + glyphs_additionals.ASCII 
     f"{glyph}StcTok" for glyph in glyphs_additionals.sp_scaled
 ] + [".mark"]
 
-COMBINING = {"combCartTok"} | {f"cartTally{i}Tok" for i in range(1, 6)}
+COMBINING = [
+    f"{glyph}Tok" for glyph in
+    ["combCart", "combPiExt", "combExt"]
+    + glyphs_additionals.sp_ext_extra
+    + [f"cartTally{i}" for i in range(1, 6)]
+]
 
 fb = FontBuilder(EM, isTTF=False)
 

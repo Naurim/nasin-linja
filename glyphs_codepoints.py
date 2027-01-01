@@ -242,28 +242,28 @@ sp = {
     0x300D: "to",
 }
 
-#    0xF1993: "startPiExt",
-#    0xF1994: "combPiExt",
-
 sp_punc = {
     0xF1990: "startCart",
     0xF1991: "endCart",
     0xF1992: "combCart",
 
-    0xF199C: "cartDot1",
-    0xF199D: "cartColon",
-    0xF199E: "cartTally1",
+    0xF1993: "startPiExt",
+    0xF1994: "combPiExt",
+    0xF1999: "combExt",
+
+    0xF199C: "cartTally1",
+    0xF199D: "cartDot1",
+    0xF199E: "cartColon",
 }
 
 sp_control = {
     0x200D: "zwJoin",
     0xF1995: "stackJoin",
     0xF1996: "scaleJoin",
-#    0xF1997: "startExt",
-#    0xF1998: "endExt",
-#    0xF1999: "combExt",
-#    0xF1997: "startRevExt",
-#    0xF1998: "endRevExt",
+    0xF1997: "startExt",
+    0xF1998: "endExt",
+    0xF199A: "startRevExt",
+    0xF199B: "endRevExt",
 }
 
 sp_vars = {
