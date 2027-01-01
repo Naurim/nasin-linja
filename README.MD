@@ -15,7 +15,9 @@ Most automatic substitutions can be cancelled by putting a `\` (backslash) befor
 | input | result |
 |---|---|
 | `\toki` | letters instead of a glyph |
-| `\[` | a bracket without a cartouche |
+| `\[` | a bracket without opening a cartouche |
+| `\(` | a parenthesis without opening an extended glyph |
+| `\{` | a brace without opening a low extended glyph |
 | `\A` | a letter without a cartouche |
 | `\_` | a plain underscore |
 | `\=` | a plain equals sign |
@@ -39,7 +41,7 @@ A word written in Latin script is replaced with a glyph, but only on an exact ma
 | what | how |
 |---|---|
 | `sewi` | the alternative glyph by default (an upside-down `anpa`); the standard one is `sewi2` |
-| `ni` | has no direction on its own, a direction must be added separately. |
+| `ni` | has no direction on its own, a direction must be added separately |
 | `pu` | not present |
 
 ## Alternative glyphs
@@ -156,6 +158,33 @@ Outside cartouches, dots and colons are ordinary punctuation.
 
 Outside a cartouche, commas stay commas.
 
+## Extended glyphs
+
+Some glyphs can have an [extended](https://sona.pona.la/wiki/Extended_glyphs) (long) version. There is also a *low* version of extended glyphs, which lets you nest them or use them together with cartouches.
+
+![extended preview](extended_preview.png)
+
+| input | result |
+|---|---|
+| `(` | start of an extended glyph |
+| `)` | end of an extended glyph |
+| `{` | start of a low extended glyph |
+| `}` | end of a low extended glyph |
+| `tawa(mi)` | extended `tawa` and underlined `mi` |
+| `toki tawa{jan pi(ma pona)}` | low extended `tawa` and a nested `pi` |
+| `(tenpo ni)la` | underline under `tenpo ni` and `la` extended to the left |
+| `{tawa(mi)}la` | `la` with a low extension to the left and a nested `tawa` |
+| `(ijo)ala(ijo)` | underlines under `ijo` and `ala` extended on both sides |
+| `tawa(ijo)kama` | underline under `ijo`; both `tawa` and `kama` are joined to the underline |
+
+Glyphs that can extend to the right: `ala`, `alasa`, `anu`, `awen`, `kama`, `ken`, `kepeken`, `lon`, `nanpa`, `open`, `pi`, `pini`, `sama`, `sona`, `tan`, `tawa`, `wile`.
+
+Glyphs that can extend to the left: `ala`, `anu`, `awen`, `kama`, `la`, `sama`.
+
+Glyphs that can extend on both sides: `ala`, `anu`, `awen`, `sama`.
+
+Glyphs that extend on both sides have a form where the extension is low on one side and regular on the other (except `sama`).
+
 ## Punctuation
 
 | input | result |
@@ -164,6 +193,10 @@ Outside a cartouche, commas stay commas.
 | `..` | two periods in one glyph |
 | `...` | three periods in one glyph |
 | `te` / `to` | quotation marks |
+
+## Known limitations
+
+Some graphics editors (and possibly other software) can't correctly handle the substitutions used for cartouches and extended glyphs, due to the way they process text. This has been observed in ibis and kleki: the cartouche outline and the underline of extended glyphs don't stretch past a single character. Unfortunately, there is nothing I can do to fix it.
 
 ## Building
 

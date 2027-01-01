@@ -85,7 +85,7 @@ ligatures = dedent(f"""\
     languagesystem DFLT dflt;
     languagesystem latn dflt;
 
-    @spaces = [ space tilde bar ];
+    @spaces = [ tilde bar ];
     {create_lookup(
         "spaces",
         """
@@ -160,6 +160,18 @@ ligatures = dedent(f"""\
         """
     )}
 
+    {create_lookup(
+        "long",
+        """
+        ignore sub backslash underscore';
+
+        sub underscore' by longTok;
+        """
+    )}
+    @canLong = [ {" ".join(f"{glyph.replace("Long", "")}Tok" for glyph in glyphs_additionals.sp_long)} ];
+    @longs = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_long)} ];
+    {create_lookup("longGlyphs", "sub @canLong' longTok by @longs;")}
+
     @canComb = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_scaled)} ];
     @stacked = [ {" ".join(f"{glyph}StcTok" for glyph in glyphs_additionals.sp_scaled)} ];
     @canOut  = [ {" ".join(f"{glyph}Tok" for glyph in glyphs_additionals.sp_outer)} ];
@@ -194,23 +206,6 @@ ligatures = dedent(f"""\
 
         sub semeTok zwJoinTok aTok by semeaTok;
         """
-    )}
-
-    {create_lookup(
-        "long",
-        """
-        ignore sub backslash underscore';
-
-        sub underscore' by longTok;
-        """
-    )}
-    {create_lookup(
-        "longGlyphs1",
-        "\n        ".join(f"sub {glyph.replace("Long", "")}Tok longTok by {glyph}Tok;" for glyph in glyphs_additionals.sp_long)
-    )}
-    {create_lookup(
-        "longGlyphs2",
-        "\n        ".join(f"sub {glyph}Tok by {glyph}Tok longTok;" for glyph in glyphs_additionals.sp_long)
     )}
 
     {create_lookup(

@@ -7,7 +7,7 @@ SAMPLE = """\
 ~| \\tan|\\soweli Nalin
 
 |||||||| sitelen nasin linja
-|||||||tan soweli[nasin,,linja,,,]
+|||||||tan{soweli[nasin,,linja,,,]}
 
 |||\\ABCDEFGHIJKLM
 |||\\NOPQRSTUVWXYZ
@@ -15,10 +15,10 @@ SAMPLE = """\
 |||nopqrstuvwxyz
 ~||||0123456789
 ||||| , . .. ... !? | :;
-~|| \\~ @#$%^&*- \\_ + \\= / \\\\
-~||| <>() \\[ \\]{} | `'" 
+|| \\~ @#$%^&*- \\_ + \\= / \\\\ \\|
+~||| <>\\ \\(\\) \\[ \\] \\{ \\} | `'" 
 
-||||[|, ijo&wan,, . ijo&tu,,, .. ijo&mute,,,, ... ijo&ale,,,,, :]mu2
+||||[|, ijo&wan .,, ijo&tu ..,,, ijo&mute ...,,,, ijo&ale :,,,,,]mu2
 
 a akesi ala alasa ale anpa ante anu awen e en esun ijo ike ilo insa jaki jan jelo
 jo kala kalama kama kasi ken kepeken kili kiwen ko kon kule kulupu kute la lape laso lawa len
@@ -38,18 +38,31 @@ wan waso wawa weka wile namako kin oko kipisi leko monsuta tonsi kijetesantakalu
 ~|||| ni: niV niV< ni< ni^< ni^ ni^> ni> niV>\
 """
 
-FONT_PATH = "nasin-linja.otf"
-OUTPUT_PATH = "preview.png"
+EXTENDED_SAMPLE = """\
+|||ala~alasa~anu~awen~kama~ken~kepeken~la~lon~nanpa~open~pi~pini~sama~sona~tan~tawa~wile~
+|ni>: ala()~alasa()~anu()~awen()~kama()~ken()~kepeken()||lon()~nanpa()~open()~pi()~pini()~sama()~sona()~tan()~tawa()~wile()
+|ni>: ala{}~alasa{}~anu{}~awen{}~kama{}~ken{}~kepeken{}||lon{}~nanpa{}~open{}~pi{}~pini{}~sama{}~sona{}~tan{}~tawa{}~wile{}
+|ni<: ()ala~|~()anu~()awen~()kama~|||()la||||||||()sama
+|ni<: {}ala~|~{}anu~{}awen~{}kama~|||{}la||||||||{}sama
+ni< ni>: ()ala()~|~()anu()~()awen()||||||||||||||()sama()
+ni< ni>: {}ala{}~|~{}anu{}~{}awen{}||||||||||||||{}sama{}
+ni< ni>: ()ala{}~|~()anu{}~()awen{}
+ni< ni>: {}ala()~|~{}anu()~{}awen()
 
-FONT_SIZE = 75
-PADDING = 40
+|pona tawa(ale) | tomo pi{soweli[nasin,,linja,,,]} | toki tawa{jan pi(ma&pona)} | {tawa(mi)}la | (ijo)ala(ijo) | tawa(ijo)kama\
+"""
+
+FONT_PATH = "nasin-linja.otf"
+
+FONT_SIZE = 50
+PADDING = 30
 SPACING = 0
 
 BACKGROUND = "#ffffff"
 FOREGROUND = "#000000"
 
 
-def create_preview():
+def create_preview(sample, output_path):
     if not features.check_feature("raqm"):
         raise RuntimeError("Pillow requires RAQM support")
 
@@ -65,7 +78,7 @@ def create_preview():
 
     bbox = draw.multiline_textbbox(
         (0, 0),
-        SAMPLE,
+        sample,
         font=font,
         spacing=SPACING,
         features=["liga"]
@@ -86,15 +99,16 @@ def create_preview():
 
     draw.multiline_text(
         (PADDING - left, PADDING - top),
-        SAMPLE,
+        sample,
         font=font,
         fill=FOREGROUND,
         spacing=SPACING,
         features=["liga"]
     )
 
-    image.save(OUTPUT_PATH)
+    image.save(output_path)
 
 
 if __name__ == "__main__":
-    create_preview()
+    create_preview(SAMPLE, "preview.png")
+    create_preview(EXTENDED_SAMPLE, "extended_preview.png")
