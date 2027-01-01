@@ -452,7 +452,7 @@ lookup combOuterAnch {
     pos base openOutTok    <anchor  0    278> mark @INSIDE;
     pos base palisaOutTok  <anchor  0    0>   mark @INSIDE;
     pos base panaOutTok    <anchor -11  -278> mark @INSIDE;
-    pos base piOutTok      <anchor -75   75>  mark @INSIDE;
+    pos base piOutTok      <anchor  75   75>  mark @INSIDE;
     pos base pilinOutTok   <anchor  0   -13>  mark @INSIDE;
     pos base pokaOutTok    <anchor -113  75>  mark @INSIDE;
     pos base pokiOutTok    <anchor  0    0>   mark @INSIDE;
