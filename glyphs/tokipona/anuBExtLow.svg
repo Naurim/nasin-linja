@@ -20,11 +20,28 @@
        id="path495-6" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="M 50060,10675 V 9650.0001"
-       id="path496-4" />
+       d="M 50060,10525 V 9650.0001"
+       id="path153-4-1-4-9" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       id="path6-3-1-4-1-0-4-2-1"
+       d="m 50210,10675 a 150,150 0 0 1 -106.066,-43.934 A 150,150 0 0 1 50060,10525" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       d="m 50210,10675 h 425"
+       id="path14-7" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 49485,10675 h 1150"
-       id="path153-4-1-4-9" />
+       d="M 50060,10525 V 9650.0001"
+       id="path153-4-1-4-97-6" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       id="path6-3-1-4-1-0-4-2-7-3"
+       d="m -49910,10675 a 150,150 0 0 1 -106.066,-43.934 A 150,150 0 0 1 -50060,10525"
+       transform="scale(-1,1)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       d="m 49910,10675 h -425"
+       id="path14-6-9" />
   </g>
 </svg>

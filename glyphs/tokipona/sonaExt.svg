@@ -13,7 +13,11 @@
      id="defs1" />
   <g
      id="layer1"
-     transform="translate(-65385,-5100.0002)">
+     transform="translate(-65385,-5100.0004)">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       id="path6-3-1-4-1"
+       d="M 66335.008,6650 A 150,150 0 0 1 66228.942,6606.066 150,150 0 0 1 66185.008,6500" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
        d="m 65734.99,5850.0019 h 450.02 v 524.9983 h -450.02 z"
@@ -31,8 +35,12 @@
        d="m 65701.28,5537.8317 76.09,99.1701"
        id="path80-15-7-0-0" />
     <path
-       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 66185.01,6375.0002 v 275 H 66535"
-       id="path14" />
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       d="m 66335.008,6650 199.992,2e-4"
+       id="path19" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       d="M 66185.008,6500 V 6375.0002"
+       id="path20" />
   </g>
 </svg>

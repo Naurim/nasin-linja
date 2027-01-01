@@ -32,11 +32,19 @@
        id="path15" />
     <path
        style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
-       d="m 55660,6249.999 v 625.0012 h 275"
+       d="M 55660,6249.999 V 6725"
        id="path16" />
     <path
        style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
        d="m 55060.001,6374.9981 -125,-25.0001"
        id="path25" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       id="path6-3-1-4-1-0-4-6"
+       d="M 55810,6875 A 150,150 0 0 1 55703.934,6831.066 150,150 0 0 1 55660,6725" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       d="M 55935,6875.0002 55810,6875"
+       id="path6" />
   </g>
 </svg>

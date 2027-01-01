@@ -108,7 +108,10 @@ def create_preview(sample, output_path):
 
     image.save(output_path)
 
-
-if __name__ == "__main__":
+def main():
     create_preview(SAMPLE, "preview.png")
     create_preview(EXTENDED_SAMPLE, "extended_preview.png")
+
+
+if __name__ == "__main__":
+    main()

@@ -15,6 +15,10 @@
      id="layer1"
      transform="translate(-66710,-5100.0004)">
     <path
+       style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
+       id="path6-3-1-4-1-0"
+       d="M 67860,6650 A 150,150 0 0 1 67753.934,6606.066 150,150 0 0 1 67710,6500" />
+    <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 66860,6043.967 162.5,162.4993 162.5,-162.4993"
        id="path121-8-3" />
@@ -24,7 +28,7 @@
        d="m 67022.5,6037.2871 a 343.75,343.75 0 0 1 343.75,-343.75 343.75,343.75 0 0 1 343.75,343.75" />
     <path
        style="fill:none;stroke:#000000;stroke-width:150;stroke-linecap:round;stroke-linejoin:round"
-       d="m 67710,6037.2871 v 612.7131 h 150"
+       d="M 67710,6037.2871 V 6500"
        id="path32" />
   </g>
 </svg>
