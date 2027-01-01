@@ -20,10 +20,10 @@ from font_preview import create_preview
 font_name = "nasin-linja"
 version = "pre 3"
 
-EM      = 1700
+EM      = 1150
 WIDTH   = 1150
 ASCENT  = 1350
-DESCENT = -350
+DESCENT = -500
 
 UL_POS =  -225
 UL_THICK = 150
