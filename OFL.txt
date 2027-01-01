@@ -1,4 +1,4 @@
-Copyright (c) 2026, Naurim (https://github.com/Naurim),
+Copyright (c) 2026-2027, Naurim (https://github.com/Naurim),
 with Reserved Font Name "nasin-linja".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
