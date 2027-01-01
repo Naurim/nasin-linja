@@ -22,10 +22,10 @@ version = "pre 3"
 
 EM      = 1150
 WIDTH   = 1150
-ASCENT  = 1350
+ASCENT  = 1425
 DESCENT = -500
 
-UL_POS =  -225
+UL_POS =  -575
 UL_THICK = 150
 
 COPYRIGHT = "Copyright (c) 2026 Naurim (https://github.com/Naurim)"
