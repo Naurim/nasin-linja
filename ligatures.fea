@@ -5,7 +5,7 @@
 @tallyMarks = [ cartTally1Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok ];
 @lettersBlock = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U W X Y Z ];
 
-@ANY = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z exclam quotedbl numberSign dollar percent ampersand quotesng parenLeft parenRight asterisk plus comma hyphen period1 slash zero one two three four five six seven eight nine colon semicolon less equal greater question at bracketLeft backslash bracketRight circum underscore grave braceLeft bar braceRight tilde aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok teTok toTok startCartTok endCartTok combCartTok startPiExtTok combPiExtTok combExtTok cartTally1Tok cartDot1Tok cartColonTok sewi2Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok cartDot2Tok cartDot3Tok longTok sotoTok tejeTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok mu2Tok mute2Tok aaTok aaaTok ooTok oooTok nnTok nnnTok semeaTok aLongTok aaLongTok aaaLongTok nLongTok nnLongTok nnnLongTok longTok space spaceTok fullSpaceTok ];
+@ANY = [ a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z exclam quotedbl numberSign dollar percent ampersand quotesng parenLeft parenRight asterisk plus comma hyphen period1 slash zero one two three four five six seven eight nine colon semicolon less equal greater question at bracketLeft backslash bracketRight circum underscore grave braceLeft bar braceRight tilde aTok akesiTok alaTok alasaTok aleTok anpaTok anteTok anuTok awenTok eTok enTok esunTok ijoTok ikeTok iloTok insaTok jakiTok janTok jeloTok joTok kalaTok kalamaTok kamaTok kasiTok kenTok kepekenTok kiliTok kiwenTok koTok konTok kuleTok kulupuTok kuteTok laTok lapeTok lasoTok lawaTok lenTok leteTok liTok liliTok linjaTok lipuTok lojeTok lonTok lukaTok lukinTok lupaTok maTok mamaTok maniTok meliTok miTok mijeTok mokuTok moliTok monsiTok muTok munTok musiTok muteTok nanpaTok nasaTok nasinTok nenaTok niTok nimiTok nokaTok oTok olinTok onaTok openTok pakalaTok paliTok palisaTok panTok panaTok piTok pilinTok pimejaTok piniTok pipiTok pokaTok pokiTok ponaTok samaTok seliTok seloTok semeTok sewiTok sijeloTok sikeTok sinTok sinaTok sinpinTok sitelenTok sonaTok soweliTok suliTok sunoTok supaTok suwiTok tanTok tasoTok tawaTok teloTok tenpoTok tokiTok tomoTok tuTok unpaTok utaTok utalaTok waloTok wanTok wasoTok wawaTok wekaTok wileTok namakoTok kinTok okoTok kipisiTok lekoTok monsutaTok tonsiTok kijetesantakaluTok sokoTok lanpanTok nTok misikekeTok majunaTok kikiTok teTok toTok startCartTok endCartTok combCartTok startPiExtTok combPiExtTok combExtTok cartTally1Tok cartDot1Tok cartColonTok sewi2Tok cartTally2Tok cartTally3Tok cartTally4Tok cartTally5Tok cartDot2Tok cartDot3Tok longTok sotoTok tejeTok niSTok niSWTok niWTok niNWTok niNTok niNETok niETok niSETok mu2Tok mute2Tok aaTok aaaTok ooTok oooTok nnTok nnnTok semeaTok aLongTok aaLongTok aaaLongTok nLongTok nnLongTok nnnLongTok aStcTok akesiStcTok alaStcTok alasaStcTok aleStcTok anpaStcTok anteStcTok anuStcTok awenStcTok eStcTok enStcTok esunStcTok ijoStcTok ikeStcTok iloStcTok insaStcTok jakiStcTok janStcTok jeloStcTok joStcTok kalaStcTok kalamaStcTok kamaStcTok kasiStcTok kenStcTok kepekenStcTok kijetesantakaluStcTok kikiStcTok kiliStcTok kinStcTok kipisiStcTok kiwenStcTok koStcTok konStcTok kuleStcTok kulupuStcTok kuteStcTok laStcTok lanpanStcTok lapeStcTok lasoStcTok lawaStcTok lekoStcTok lenStcTok leteStcTok liStcTok liliStcTok linjaStcTok lipuStcTok lojeStcTok lonStcTok lukaStcTok lukinStcTok lupaStcTok maStcTok majunaStcTok mamaStcTok maniStcTok meliStcTok miStcTok mijeStcTok misikekeStcTok mokuStcTok moliStcTok monsiStcTok monsutaStcTok muStcTok munStcTok musiStcTok muteStcTok mute2StcTok nStcTok namakoStcTok nanpaStcTok nasaStcTok nasinStcTok nenaStcTok niStcTok niEStcTok niNStcTok niNEStcTok niNWStcTok niSStcTok niSEStcTok niSWStcTok niWStcTok nimiStcTok nokaStcTok oStcTok okoStcTok olinStcTok onaStcTok openStcTok pakalaStcTok paliStcTok palisaStcTok panStcTok panaStcTok piStcTok pilinStcTok pimejaStcTok piniStcTok pipiStcTok pokaStcTok pokiStcTok ponaStcTok samaStcTok seliStcTok seloStcTok semeStcTok semeaStcTok sewiStcTok sijeloStcTok sikeStcTok sinStcTok sinaStcTok sinpinStcTok sitelenStcTok sokoStcTok sonaStcTok sotoStcTok soweliStcTok suliStcTok sunoStcTok supaStcTok suwiStcTok tanStcTok tasoStcTok tawaStcTok tejeStcTok teloStcTok tenpoStcTok tokiStcTok tomoStcTok tonsiStcTok tuStcTok unpaStcTok utaStcTok utalaStcTok waloStcTok wanStcTok wasoStcTok wawaStcTok wekaStcTok wileStcTok akesiTok anpaTok anteTok anuTok awenTok ijoTok ikeTok insaTok janTok joTok kalaTok kalamaTok kamaTok kiliTok kiwenTok konTok lawaTok lenTok lipuTok lukaTok lukinTok lupaTok majunaTok mamaTok maniTok miTok mijeTok monsiTok muTok musiTok namakoTok nanpaTok nenaTok niTok nimiTok olinTok onaTok openTok palisaTok panaTok piTok pilinTok pokaTok pokiTok ponaTok samaTok seloTok sewiTok sijeloTok sinTok sinaTok sinpinTok sitelenTok sokoTok sonaTok sotoTok soweliTok suliTok sunoTok tanTok tawaTok tejeTok teloTok tokiTok tomoTok tonsiTok tuTok utaTok wawaTok wekaTok wileTok akesiOutTok anpaOutTok anteOutTok anuOutTok awenOutTok ijoOutTok ikeOutTok insaOutTok janOutTok joOutTok kalaOutTok kalamaOutTok kamaOutTok kiliOutTok kiwenOutTok konOutTok lawaOutTok lenOutTok lipuOutTok lukaOutTok lukinOutTok lupaOutTok majunaOutTok mamaOutTok maniOutTok miOutTok mijeOutTok monsiOutTok muOutTok musiOutTok namakoOutTok nanpaOutTok nenaOutTok niOutTok nimiOutTok olinOutTok onaOutTok openOutTok palisaOutTok panaOutTok piOutTok pilinOutTok pokaOutTok pokiOutTok ponaOutTok samaOutTok seloOutTok sewiOutTok sijeloOutTok sinOutTok sinaOutTok sinpinOutTok sitelenOutTok sokoOutTok sonaOutTok sotoOutTok soweliOutTok suliOutTok sunoOutTok tanOutTok tawaOutTok tejeOutTok teloOutTok tokiOutTok tomoOutTok tonsiOutTok tuOutTok utaOutTok wawaOutTok wekaOutTok wileOutTok aInTok akesiInTok alaInTok alasaInTok aleInTok anpaInTok anteInTok anuInTok awenInTok eInTok enInTok esunInTok ijoInTok ikeInTok iloInTok insaInTok jakiInTok janInTok jeloInTok joInTok kalaInTok kalamaInTok kamaInTok kasiInTok kenInTok kepekenInTok kijetesantakaluInTok kikiInTok kiliInTok kinInTok kipisiInTok kiwenInTok koInTok konInTok kuleInTok kulupuInTok kuteInTok laInTok lanpanInTok lapeInTok lasoInTok lawaInTok lekoInTok lenInTok leteInTok liInTok liliInTok linjaInTok lipuInTok lojeInTok lonInTok lukaInTok lukinInTok lupaInTok maInTok majunaInTok mamaInTok maniInTok meliInTok miInTok mijeInTok misikekeInTok mokuInTok moliInTok monsiInTok monsutaInTok muInTok munInTok musiInTok muteInTok mute2InTok nInTok namakoInTok nanpaInTok nasaInTok nasinInTok nenaInTok niInTok niEInTok niNInTok niNEInTok niNWInTok niSInTok niSEInTok niSWInTok niWInTok nimiInTok nokaInTok oInTok okoInTok olinInTok onaInTok openInTok pakalaInTok paliInTok palisaInTok panInTok panaInTok piInTok pilinInTok pimejaInTok piniInTok pipiInTok pokaInTok pokiInTok ponaInTok samaInTok seliInTok seloInTok semeInTok semeaInTok sewiInTok sijeloInTok sikeInTok sinInTok sinaInTok sinpinInTok sitelenInTok sokoInTok sonaInTok sotoInTok soweliInTok suliInTok sunoInTok supaInTok suwiInTok tanInTok tasoInTok tawaInTok tejeInTok teloInTok tenpoInTok tokiInTok tomoInTok tonsiInTok tuInTok unpaInTok utaInTok utalaInTok waloInTok wanInTok wasoInTok wawaInTok wekaInTok wileInTok longTok space spaceTok fullSpaceTok ];
 
 languagesystem DFLT dflt;
 languagesystem latn dflt;
@@ -314,11 +314,17 @@ lookup vars {
 @canOut  = [ akesiTok anpaTok anteTok anuTok awenTok ijoTok ikeTok insaTok janTok joTok kalaTok kalamaTok kamaTok kiliTok kiwenTok konTok lawaTok lenTok lipuTok lukaTok lukinTok lupaTok majunaTok mamaTok maniTok miTok mijeTok monsiTok muTok musiTok namakoTok nanpaTok nenaTok niTok nimiTok olinTok onaTok openTok palisaTok panaTok piTok pilinTok pokaTok pokiTok ponaTok samaTok seloTok sewiTok sijeloTok sinTok sinaTok sinpinTok sitelenTok sokoTok sonaTok sotoTok soweliTok suliTok sunoTok tanTok tawaTok tejeTok teloTok tokiTok tomoTok tonsiTok tuTok utaTok wawaTok wekaTok wileTok ];
 @outer   = [ akesiOutTok anpaOutTok anteOutTok anuOutTok awenOutTok ijoOutTok ikeOutTok insaOutTok janOutTok joOutTok kalaOutTok kalamaOutTok kamaOutTok kiliOutTok kiwenOutTok konOutTok lawaOutTok lenOutTok lipuOutTok lukaOutTok lukinOutTok lupaOutTok majunaOutTok mamaOutTok maniOutTok miOutTok mijeOutTok monsiOutTok muOutTok musiOutTok namakoOutTok nanpaOutTok nenaOutTok niOutTok nimiOutTok olinOutTok onaOutTok openOutTok palisaOutTok panaOutTok piOutTok pilinOutTok pokaOutTok pokiOutTok ponaOutTok samaOutTok seloOutTok sewiOutTok sijeloOutTok sinOutTok sinaOutTok sinpinOutTok sitelenOutTok sokoOutTok sonaOutTok sotoOutTok soweliOutTok suliOutTok sunoOutTok tanOutTok tawaOutTok tejeOutTok teloOutTok tokiOutTok tomoOutTok tonsiOutTok tuOutTok utaOutTok wawaOutTok wekaOutTok wileOutTok ];
 @inner   = [ aInTok akesiInTok alaInTok alasaInTok aleInTok anpaInTok anteInTok anuInTok awenInTok eInTok enInTok esunInTok ijoInTok ikeInTok iloInTok insaInTok jakiInTok janInTok jeloInTok joInTok kalaInTok kalamaInTok kamaInTok kasiInTok kenInTok kepekenInTok kijetesantakaluInTok kikiInTok kiliInTok kinInTok kipisiInTok kiwenInTok koInTok konInTok kuleInTok kulupuInTok kuteInTok laInTok lanpanInTok lapeInTok lasoInTok lawaInTok lekoInTok lenInTok leteInTok liInTok liliInTok linjaInTok lipuInTok lojeInTok lonInTok lukaInTok lukinInTok lupaInTok maInTok majunaInTok mamaInTok maniInTok meliInTok miInTok mijeInTok misikekeInTok mokuInTok moliInTok monsiInTok monsutaInTok muInTok munInTok musiInTok muteInTok mute2InTok nInTok namakoInTok nanpaInTok nasaInTok nasinInTok nenaInTok niInTok niEInTok niNInTok niNEInTok niNWInTok niSInTok niSEInTok niSWInTok niWInTok nimiInTok nokaInTok oInTok okoInTok olinInTok onaInTok openInTok pakalaInTok paliInTok palisaInTok panInTok panaInTok piInTok pilinInTok pimejaInTok piniInTok pipiInTok pokaInTok pokiInTok ponaInTok samaInTok seliInTok seloInTok semeInTok semeaInTok sewiInTok sijeloInTok sikeInTok sinInTok sinaInTok sinpinInTok sitelenInTok sokoInTok sonaInTok sotoInTok soweliInTok suliInTok sunoInTok supaInTok suwiInTok tanInTok tasoInTok tawaInTok tejeInTok teloInTok tenpoInTok tokiInTok tomoInTok tonsiInTok tuInTok unpaInTok utaInTok utalaInTok waloInTok wanInTok wasoInTok wawaInTok wekaInTok wileInTok ];
+@joiners = [ stackJoinTok scaleJoinTok zwJoinTok ];
 lookup joins {
     lookupflag 0;
-    sub @canComb hyphen'    by stackJoinTok;
-    sub @canComb plus'      by scaleJoinTok;
+    sub @canComb hyphen' by stackJoinTok;
+    sub hyphen' @canComb by stackJoinTok;
+
+    sub @canComb plus' by scaleJoinTok;
+    sub plus' @canComb by scaleJoinTok;
+
     sub @canComb ampersand' by zwJoinTok;
+    sub ampersand' @canComb by zwJoinTok;
 } joins;
 
 
@@ -547,6 +553,7 @@ lookup backslashCleanup {
 
 
 @cartState = [ .mark @tallyMarks ];
+@cartExclude = [ spaceTok combCartTok @tallyMarks @joiners ];
 lookup cartScan {
     lookupflag 0;
     ignore sub startCartTok' @lettersASCII combCartTok;
@@ -555,8 +562,6 @@ lookup cartScan {
     ignore sub @cartState endCartTok';
 
     sub startCartTok' by startCartTok .mark;
-
-    sub @cartState spaceTok' by spaceTok .mark;
 
     sub .mark period3' by cartDot3Tok combCartTok .mark;
     sub .mark period2' by cartDot2Tok combCartTok .mark;
@@ -569,14 +574,16 @@ lookup cartScan {
     sub .mark comma' comma' by cartTally2Tok;
     sub .mark comma' by cartTally1Tok;
 
-    ignore sub @tallyMarks';
+    ignore sub @cartState @outer' @inner;
+    ignore sub @cartState @stacked' stackJoinTok @stacked;
 
     sub @cartState @outer @inner' by @inner combCartTok .mark;
     sub @cartState @stacked stackJoinTok @stacked' by @stacked combCartTok .mark;
 
+    sub @cartState @cartExclude' by @cartExclude .mark;
+
     sub @cartState @ANY' by @ANY combCartTok .mark;
 } cartScan;
-
 
 lookup cartMarkCleanup {
     lookupflag 0;
@@ -615,11 +622,14 @@ lookup extGlyphs {
 } extGlyphs;
 
 
-@extExclude = [ spaceTok combCartTok @tallyMarks combExtTok combPiExtTok startExtLowTok endExtLowTok ];
+@extExclude = [ spaceTok combCartTok @tallyMarks combExtTok combPiExtTok startExtLowTok endExtLowTok @joiners ];
 lookup extScan {
     lookupflag 0;
     ignore sub .mark endExtTok';
     sub startExtTok' by startExtTok .mark;
+
+    ignore sub .mark @outer' @inner;
+    ignore sub .mark @stacked' stackJoinTok @stacked;
 
     sub .mark @outer @inner' by @inner combExtTok .mark;
     sub .mark @stacked stackJoinTok @stacked' by @stacked combExtTok .mark;
@@ -635,12 +645,15 @@ lookup extMarkCleanup {
 } extMarkCleanup;
 
 
-@extLowExclude = [ spaceTok startExtTok endExtTok combExtTok combPiExtTok combCartTok @tallyMarks ];
+@extLowExclude = [ spaceTok startExtTok endExtTok combExtTok combPiExtTok combCartTok @tallyMarks @joiners ];
 @extLowANY = [ @ANY @extBoth @extRight @extLeft ];
 lookup extLowScan {
     lookupflag 0;
     ignore sub .mark endExtLowTok';
     sub startExtLowTok' by startExtLowTok .mark;
+
+    ignore sub .mark @outer' @inner;
+    ignore sub .mark @stacked' stackJoinTok @stacked;
 
     sub .mark @outer @inner' by @inner combExtLowTok .mark;
     sub .mark @stacked stackJoinTok @stacked' by @stacked combExtLowTok .mark;
