@@ -18,7 +18,7 @@ from create_lig import create_ligatures
 from font_preview import main as create_preview
 
 font_name = "nasin-linja"
-version = "3.0"
+version = "3.1"
 
 EM      = 1150
 WIDTH   = 1150

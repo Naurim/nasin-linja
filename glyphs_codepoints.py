@@ -251,9 +251,9 @@ sp_punc = {
     0xF1994: "combPiExt",
     0xF1999: "combExt",
 
-    0xF199C: "cartTally1",
-    0xF199D: "cartDot1",
-    0xF199E: "cartColon",
+    0xF199C: "cartDot1",
+    0xF199D: "cartColon",
+    0xF199E: "cartTally1",
 }
 
 sp_control = {
